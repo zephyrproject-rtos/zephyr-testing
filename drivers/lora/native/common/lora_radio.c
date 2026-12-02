@@ -1,5 +1,6 @@
 /*
  * Copyright (c) 2026 Carlo Caione <ccaione@baylibre.com>
+ * Copyright (c) 2026 Giuseppe Fabiano <gfabiano40@gmail.com>
  * SPDX-License-Identifier: Apache-2.0
  */
 
@@ -9,6 +10,7 @@
 #include <zephyr/drivers/lora.h>
 #include <zephyr/kernel.h>
 #include <zephyr/sys/util.h>
+#include <zephyr/sys/time_units.h>
 
 #include "lora_radio.h"
 
@@ -610,4 +612,51 @@ uint32_t lora_radio_airtime(const struct device *dev, uint32_t data_len)
 	k_mutex_unlock(&data->lock);
 
 	return airtime;
+}
+
+uint32_t lora_radio_lora_airtime_ms(uint32_t bw_hz, uint8_t sf, uint8_t cr,
+				    uint32_t preamble_len, bool ldro, bool explicit_hdr,
+				    bool crc, uint32_t payload_len)
+{
+	uint64_t quarters;
+	uint32_t n_payload;
+	int32_t tmp;
+	int32_t de = ldro ? 1 : 0;
+	/* SF5 and SF6 add two symbols of fine synchronization to the preamble */
+	bool fine_sync = sf < 7;
+
+	/* Payload symbol count */
+	tmp = 8 * (int32_t)payload_len - 4 * sf + (fine_sync ? 0 : 8) + (explicit_hdr ? 20 : 0) +
+	      (crc ? 16 : 0);
+	if (tmp < 0) {
+		tmp = 0;
+	}
+
+	n_payload = 8U + (uint32_t)(((tmp + 4 * (sf - 2 * de) - 1) / (4 * (sf - 2 * de))) *
+				    (cr + 4));
+
+	/* Quarter symbols: preamble, 4.25 extra (6.25 with fine synchronization), payload */
+	quarters = 4ULL * ((uint64_t)preamble_len + n_payload) + (fine_sync ? 25U : 17U);
+
+	/*
+	 * A symbol lasts 2^SF / BW. Rounding it would shorten the total by up to
+	 * one microsecond per symbol, which shows at the widest bandwidths.
+	 */
+	return (uint32_t)((quarters * BIT(sf) * MSEC_PER_SEC + 2ULL * bw_hz) / (4ULL * bw_hz));
+}
+
+uint32_t lora_radio_gfsk_airtime_ms(const struct lora_modem_config_gfsk *cfg,
+				    uint32_t data_len, uint32_t header_bits)
+{
+	uint32_t payload = cfg->fixed_len ? cfg->payload_len : data_len;
+	uint64_t bits;
+
+	bits = (uint64_t)(cfg->preamble_len + cfg->sync_word_len + payload +
+			  (cfg->packet_crc_disable ? 0U : 2U)) *
+	       BITS_PER_BYTE;
+	if (!cfg->fixed_len) {
+		bits += header_bits;
+	}
+
+	return (uint32_t)DIV_ROUND_UP(bits * MSEC_PER_SEC, cfg->bitrate);
 }
