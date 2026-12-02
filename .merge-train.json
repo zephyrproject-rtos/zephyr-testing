@@ -72,7 +72,7 @@
       "frozen": false,
       "head_sha": "1651ecb3b247047151360fadf8e559818b7cfbea",
       "fetched_sha": "1651ecb3b247047151360fadf8e559818b7cfbea",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 120165,
@@ -130,7 +130,7 @@
       "frozen": false,
       "head_sha": "3b59e2037e0bb71838155c2c0c942bdf06cba184",
       "fetched_sha": "3b59e2037e0bb71838155c2c0c942bdf06cba184",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 121104,
@@ -188,7 +188,7 @@
       "frozen": false,
       "head_sha": "b0de0165eda4bfef15c923658a9e7d3bee48e0cc",
       "fetched_sha": "b0de0165eda4bfef15c923658a9e7d3bee48e0cc",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 123804,
@@ -249,7 +249,7 @@
       "frozen": false,
       "head_sha": "7d705f89369dbfb7d079b3115041a1233810aea5",
       "fetched_sha": "7d705f89369dbfb7d079b3115041a1233810aea5",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 123938,
@@ -306,7 +306,7 @@
       "frozen": false,
       "head_sha": "674bde7891daf486ff89ebde88b80cde8f4db059",
       "fetched_sha": "674bde7891daf486ff89ebde88b80cde8f4db059",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 124182,
@@ -367,7 +367,7 @@
       "frozen": false,
       "head_sha": "7e11340265caf1837ab89a3470a9685ac61ab52f",
       "fetched_sha": "7e11340265caf1837ab89a3470a9685ac61ab52f",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 125734,
@@ -428,7 +428,7 @@
       "frozen": false,
       "head_sha": "0e3285e9aaf3db7747f47b7dec26a0f1402c6939",
       "fetched_sha": "0e3285e9aaf3db7747f47b7dec26a0f1402c6939",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 126880,
@@ -486,7 +486,7 @@
       "frozen": false,
       "head_sha": "35dac4922c92c1ef65327437d64dc36f917eba66",
       "fetched_sha": "35dac4922c92c1ef65327437d64dc36f917eba66",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 126890,
@@ -546,7 +546,7 @@
       "frozen": false,
       "head_sha": "b5b8f1623c4e8a6019229a656970f0e63ca030df",
       "fetched_sha": "b5b8f1623c4e8a6019229a656970f0e63ca030df",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 127018,
@@ -607,7 +607,7 @@
       "frozen": false,
       "head_sha": "b1e1e30a2101d5efe2ae82eaf08000c2775c39cf",
       "fetched_sha": "b1e1e30a2101d5efe2ae82eaf08000c2775c39cf",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 127028,
@@ -668,7 +668,7 @@
       "frozen": false,
       "head_sha": "7ba0148b6e5b06a43ef7ee72b9f4a13fafaf40ed",
       "fetched_sha": "7ba0148b6e5b06a43ef7ee72b9f4a13fafaf40ed",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 127125,
@@ -725,7 +725,7 @@
       "frozen": false,
       "head_sha": "a7c9e43a8b147ebee16114d6012cb5eddfe1c41d",
       "fetched_sha": "a7c9e43a8b147ebee16114d6012cb5eddfe1c41d",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 127157,
@@ -786,7 +786,7 @@
       "frozen": false,
       "head_sha": "1b22208946e5412da6440f3bc5a38d73056419a7",
       "fetched_sha": "1b22208946e5412da6440f3bc5a38d73056419a7",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 127365,
@@ -845,7 +845,7 @@
       "frozen": false,
       "head_sha": "e06203098c301a0c1812305437953dc92b2edaf4",
       "fetched_sha": "e06203098c301a0c1812305437953dc92b2edaf4",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 127409,
@@ -903,7 +903,7 @@
       "frozen": false,
       "head_sha": "72155dd2e4ba2a0095ef348bc860964616a5495d",
       "fetched_sha": "72155dd2e4ba2a0095ef348bc860964616a5495d",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 127452,
@@ -962,7 +962,7 @@
       "frozen": false,
       "head_sha": "cb3d82f97c98a468704b551ec57de1f9d19683a1",
       "fetched_sha": "cb3d82f97c98a468704b551ec57de1f9d19683a1",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 127458,
@@ -1018,7 +1018,7 @@
       "frozen": false,
       "head_sha": "c6b324e5cc2e2819858779c0f63ca9df11a2d9a2",
       "fetched_sha": "c6b324e5cc2e2819858779c0f63ca9df11a2d9a2",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 127470,
@@ -1077,7 +1077,7 @@
       "frozen": false,
       "head_sha": "de1cef21e518ba7ef2b2ef7f113dda3c38df50eb",
       "fetched_sha": "de1cef21e518ba7ef2b2ef7f113dda3c38df50eb",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 127472,
@@ -1134,7 +1134,7 @@
       "frozen": false,
       "head_sha": "7535c8360332ffa079f4808ec99088f1c6e30d14",
       "fetched_sha": "7535c8360332ffa079f4808ec99088f1c6e30d14",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 127475,
@@ -1201,7 +1201,7 @@
       "frozen": false,
       "head_sha": "290168410e9042ddd4bb4d773033f73ea586218f",
       "fetched_sha": "290168410e9042ddd4bb4d773033f73ea586218f",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 127478,
@@ -1258,7 +1258,7 @@
       "frozen": false,
       "head_sha": "cb8aca242be97ede22461de77fdc8b5300b0a039",
       "fetched_sha": "cb8aca242be97ede22461de77fdc8b5300b0a039",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 127519,
@@ -1316,7 +1316,7 @@
       "frozen": false,
       "head_sha": "8bbba3f9bd296d6342eabe6195f1e32284fd73eb",
       "fetched_sha": "8bbba3f9bd296d6342eabe6195f1e32284fd73eb",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 127538,
@@ -1372,7 +1372,7 @@
       "frozen": false,
       "head_sha": "5894b3fa06cdc6549bf1e8fc2d3a1b9ecde431c2",
       "fetched_sha": "5894b3fa06cdc6549bf1e8fc2d3a1b9ecde431c2",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 127544,
@@ -1429,7 +1429,7 @@
       "frozen": false,
       "head_sha": "9fae5a32ed2390df5af4ea8fa821beee49a06445",
       "fetched_sha": "9fae5a32ed2390df5af4ea8fa821beee49a06445",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 127548,
@@ -1488,7 +1488,7 @@
       "frozen": false,
       "head_sha": "4911e16be34473077bd76e10a434ae0b55915efb",
       "fetched_sha": "4911e16be34473077bd76e10a434ae0b55915efb",
-      "result": "pending"
+      "result": "merged"
     },
     {
       "number": 127869,
@@ -1549,7 +1549,36 @@
       "frozen": false,
       "head_sha": "d4b1b74e244e45df9ba90d34f6d7233512f1d50a",
       "fetched_sha": "d4b1b74e244e45df9ba90d34f6d7233512f1d50a",
-      "result": "pending"
+      "result": "merged"
     }
-  ]
+  ],
+  "merged": [
+    117090,
+    120165,
+    121104,
+    123804,
+    123938,
+    124182,
+    125734,
+    126880,
+    126890,
+    127018,
+    127028,
+    127125,
+    127157,
+    127365,
+    127409,
+    127452,
+    127458,
+    127470,
+    127472,
+    127475,
+    127478,
+    127519,
+    127538,
+    127544,
+    127548,
+    127869
+  ],
+  "failed": []
 }
