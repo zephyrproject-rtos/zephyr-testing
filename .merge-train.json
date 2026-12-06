@@ -1,0 +1,958 @@
+{
+  "schema": 1,
+  "created_at": "2026-12-06T21:51:33+00:00",
+  "target": "main",
+  "remote": "upstream",
+  "status": "ready",
+  "branch": "integration/main-2026-12-06",
+  "base": "fd3e8135dc0a70df86397f514b91455da911a3c2",
+  "merge_list": {
+    "updated": "2026-12-06T21:44:35.197121+00:00",
+    "freeze_mode": false,
+    "latest_tag": "v4.5.0",
+    "review_window_biz_hours": 48,
+    "review_window_trivial_hours": 4,
+    "count": 130,
+    "source": "https://merge-list.zephyrproject.io/merge_list.json",
+    "fetched_at": "2026-12-06T21:51:28+00:00"
+  },
+  "pull_requests": [
+    {
+      "number": 118946,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/118946",
+      "title": "board: beagle: Add self-hosted OpenOCD support for BeagleY-AI and BeagleBone AI-64",
+      "status": "ready",
+      "author": "malto101",
+      "assignees": [
+        "Ayush1325",
+        "jadonk"
+      ],
+      "approvers": [
+        "Ayush1325",
+        "glneo"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "add-openocd-support",
+        "sha": "24e88d948b9274be825e523f4a51add487b406ce",
+        "repo": "malto101/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "platform: BeagleBoard"
+      ],
+      "created_at": "2026-09-13T19:28:58+00:00",
+      "updated_at": "2026-12-06T05:46:29+00:00",
+      "draft": false,
+      "commits": 2,
+      "changed_files": 6,
+      "additions": 192,
+      "deletions": 0,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -1392,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": false,
+      "ci_age_days": 51,
+      "frozen": false,
+      "head_sha": "24e88d948b9274be825e523f4a51add487b406ce",
+      "fetched_sha": "24e88d948b9274be825e523f4a51add487b406ce",
+      "result": "pending"
+    },
+    {
+      "number": 120422,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/120422",
+      "title": "boards: beagle: use RPMsg console on BeagleBone AI-64 main R5Fs",
+      "status": "ready",
+      "author": "moxybaba",
+      "assignees": [
+        "Ayush1325",
+        "jadonk"
+      ],
+      "approvers": [
+        "Ayush1325",
+        "glneo",
+        "malto101"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "add-uart2-console",
+        "sha": "a75967388f9022100d900525411fffddfb258568",
+        "repo": "moxybaba/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "area: IPC",
+        "platform: BeagleBoard",
+        "size: L"
+      ],
+      "created_at": "2026-09-26T11:23:52+00:00",
+      "updated_at": "2026-12-06T05:38:45+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 8,
+      "additions": 57,
+      "deletions": 2,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -1152,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "a75967388f9022100d900525411fffddfb258568",
+      "fetched_sha": "a75967388f9022100d900525411fffddfb258568",
+      "result": "pending"
+    },
+    {
+      "number": 123009,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/123009",
+      "title": "Nrf7120e essential tests",
+      "status": "ready",
+      "author": "rob-robinson-14",
+      "assignees": [
+        "bjarki-andreasen"
+      ],
+      "approvers": [
+        "bjarki-andreasen",
+        "mstasiaknordic",
+        "teburd"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "nrf7120e-essential-tests",
+        "sha": "64e7fccfeb3671ba7600457790b759ad4d41ac3f",
+        "repo": "rob-robinson-14/upstream-zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Clock Control",
+        "area: Flash",
+        "area: GPIO",
+        "area: I2C",
+        "area: I2S",
+        "area: Tests",
+        "platform: nRF",
+        "size: L"
+      ],
+      "created_at": "2026-10-21T13:35:22+00:00",
+      "updated_at": "2026-12-06T15:03:22+00:00",
+      "draft": false,
+      "commits": 5,
+      "changed_files": 24,
+      "additions": 52,
+      "deletions": 1,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -730,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "64e7fccfeb3671ba7600457790b759ad4d41ac3f",
+      "fetched_sha": "64e7fccfeb3671ba7600457790b759ad4d41ac3f",
+      "result": "pending"
+    },
+    {
+      "number": 124531,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/124531",
+      "title": "boards: rakwireless: split RAK11720 into rak11721 and rak11722",
+      "status": "ready",
+      "author": "juanjin-dev",
+      "assignees": [
+        "JordanYates"
+      ],
+      "approvers": [
+        "JordanYates",
+        "carlocaione"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "boards-rakwireless-rak11721-rak11722",
+        "sha": "b35f245f1f8e8be16d94a8eae14bdbdf1c2e9229",
+        "repo": "juanjin-dev/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "Release",
+        "area: Boards/SoCs",
+        "area: Documentation Infrastructure",
+        "area: LoRa",
+        "area: Samples",
+        "platform: RAKwireless",
+        "size: XL"
+      ],
+      "created_at": "2026-11-04T05:50:07+00:00",
+      "updated_at": "2026-12-06T15:07:53+00:00",
+      "draft": false,
+      "commits": 4,
+      "changed_files": 30,
+      "additions": 784,
+      "deletions": 341,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -498,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "b35f245f1f8e8be16d94a8eae14bdbdf1c2e9229",
+      "fetched_sha": "b35f245f1f8e8be16d94a8eae14bdbdf1c2e9229",
+      "result": "pending"
+    },
+    {
+      "number": 125166,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/125166",
+      "title": "tests: dma: Add fragments for mimxrt798s/cm33_cpu0",
+      "status": "ready",
+      "author": "VitekST",
+      "assignees": [
+        "teburd"
+      ],
+      "approvers": [
+        "teburd",
+        "zejiang0jason"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "feature/rt700-enable-dma-tests",
+        "sha": "80e701d0a7a14367a60348dd2a0d2c10aa8ae87a",
+        "repo": "nxp-upstream/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: DMA",
+        "area: Tests"
+      ],
+      "created_at": "2026-11-09T12:31:41+00:00",
+      "updated_at": "2026-12-06T15:06:15+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 3,
+      "additions": 27,
+      "deletions": 0,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -419,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "80e701d0a7a14367a60348dd2a0d2c10aa8ae87a",
+      "fetched_sha": "80e701d0a7a14367a60348dd2a0d2c10aa8ae87a",
+      "result": "pending"
+    },
+    {
+      "number": 126756,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/126756",
+      "title": "lorawan: native: add RU864 region support",
+      "status": "ready",
+      "author": "flwb-li",
+      "assignees": [
+        "JordanYates"
+      ],
+      "approvers": [
+        "JordanYates",
+        "juanjin-dev"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "lorawan-native-ru864",
+        "sha": "8737971a714512d73ae41c732789ea8154ab8b04",
+        "repo": "flwb-li/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "Release",
+        "ai-review",
+        "area: LoRa",
+        "area: Tests",
+        "size: XL"
+      ],
+      "created_at": "2026-11-23T08:00:35+00:00",
+      "updated_at": "2026-12-06T11:08:22+00:00",
+      "draft": false,
+      "commits": 3,
+      "changed_files": 15,
+      "additions": 1111,
+      "deletions": 57,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -183,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "8737971a714512d73ae41c732789ea8154ab8b04",
+      "fetched_sha": "8737971a714512d73ae41c732789ea8154ab8b04",
+      "result": "pending"
+    },
+    {
+      "number": 127100,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127100",
+      "title": "net: openthread: border_router: handle AIL iface up before OT init",
+      "status": "ready",
+      "author": "jysalaun",
+      "assignees": [
+        "jukkar",
+        "rlubos"
+      ],
+      "approvers": [
+        "jukkar",
+        "rlubos"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "ot-br-ail-before-init",
+        "sha": "cd1ee469c8faaae85eef41723df928e77b2c5c1c",
+        "repo": "nxp-upstream/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "ai-review",
+        "area: Networking",
+        "area: OpenThread",
+        "size: L"
+      ],
+      "created_at": "2026-11-25T14:26:05+00:00",
+      "updated_at": "2026-12-05T10:59:43+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 2,
+      "additions": 95,
+      "deletions": 10,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -128,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "cd1ee469c8faaae85eef41723df928e77b2c5c1c",
+      "fetched_sha": "cd1ee469c8faaae85eef41723df928e77b2c5c1c",
+      "result": "pending"
+    },
+    {
+      "number": 127168,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127168",
+      "title": "drivers: lora: enable STM32WL SMPS clock detection",
+      "status": "ready",
+      "author": "ido-shafrir",
+      "assignees": [
+        "JordanYates"
+      ],
+      "approvers": [
+        "JordanYates",
+        "carlocaione",
+        "juanjin-dev"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "lora-stm32wl-smps-clkde",
+        "sha": "2b732ac65e3447e5f07c14eccad891d3800fcb24",
+        "repo": "ido-shafrir/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: LoRa",
+        "platform: STM32",
+        "size: L"
+      ],
+      "created_at": "2026-11-26T06:55:50+00:00",
+      "updated_at": "2026-12-06T11:11:35+00:00",
+      "draft": false,
+      "commits": 2,
+      "changed_files": 6,
+      "additions": 62,
+      "deletions": 0,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -72,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "2b732ac65e3447e5f07c14eccad891d3800fcb24",
+      "fetched_sha": "2b732ac65e3447e5f07c14eccad891d3800fcb24",
+      "result": "pending"
+    },
+    {
+      "number": 127211,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127211",
+      "title": "lorawan: services: keep the uplink queue ordered by deadline",
+      "status": "ready",
+      "author": "Valentin-gt",
+      "assignees": [
+        "JordanYates"
+      ],
+      "approvers": [
+        "JordanYates",
+        "juanjin-dev"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "lorawan-services-uplink-order",
+        "sha": "efa4a25685a7642c1358c6945b65f37d64e705f5",
+        "repo": "Valentin-gt/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: LoRa",
+        "area: Tests",
+        "size: L"
+      ],
+      "created_at": "2026-11-26T12:19:43+00:00",
+      "updated_at": "2026-12-06T11:17:53+00:00",
+      "draft": false,
+      "commits": 2,
+      "changed_files": 7,
+      "additions": 219,
+      "deletions": 16,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -107,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "efa4a25685a7642c1358c6945b65f37d64e705f5",
+      "fetched_sha": "efa4a25685a7642c1358c6945b65f37d64e705f5",
+      "result": "pending"
+    },
+    {
+      "number": 127338,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127338",
+      "title": "drivers: lora: native: timeout fixes",
+      "status": "ready",
+      "author": "carlocaione",
+      "assignees": [
+        "JordanYates"
+      ],
+      "approvers": [
+        "JordanYates",
+        "juanjin-dev"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "lora-native-timeouts",
+        "sha": "9ecd80b7023b2f197b935d300527e3696edd0c76",
+        "repo": "carlocaione/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "ai-review",
+        "area: LoRa",
+        "size: L"
+      ],
+      "created_at": "2026-11-27T08:37:09+00:00",
+      "updated_at": "2026-12-06T11:06:57+00:00",
+      "draft": false,
+      "commits": 3,
+      "changed_files": 4,
+      "additions": 74,
+      "deletions": 33,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -87,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "9ecd80b7023b2f197b935d300527e3696edd0c76",
+      "fetched_sha": "9ecd80b7023b2f197b935d300527e3696edd0c76",
+      "result": "pending"
+    },
+    {
+      "number": 127476,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127476",
+      "title": "boards: seeed: add Wio RP2040 Mini board support.",
+      "status": "ready",
+      "author": "gnusaleem",
+      "assignees": [],
+      "approvers": [
+        "nordicjm",
+        "soburi",
+        "sudiiyengar-en"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "dev",
+        "sha": "23e6324aa4fa225820937fc792893a98fbaff0cd",
+        "repo": "gnusaleem/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "platform: Seeed Studio",
+        "size: L"
+      ],
+      "created_at": "2026-11-28T15:19:00+00:00",
+      "updated_at": "2026-12-06T15:23:35+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 10,
+      "additions": 403,
+      "deletions": 0,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -72,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "23e6324aa4fa225820937fc792893a98fbaff0cd",
+      "fetched_sha": "23e6324aa4fa225820937fc792893a98fbaff0cd",
+      "result": "pending"
+    },
+    {
+      "number": 127808,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127808",
+      "title": "net: ipv6: Do not add a host route towards the source when forwarding",
+      "status": "ready",
+      "author": "BCo14",
+      "assignees": [
+        "jukkar",
+        "rlubos"
+      ],
+      "approvers": [
+        "jukkar",
+        "rlubos"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "ipv6-fwd-no-route-offlink-src",
+        "sha": "5608e1b17c47bf963ca7ab0568b7c8409e8b816a",
+        "repo": "nxp-upstream/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Networking",
+        "area: Tests",
+        "size: L"
+      ],
+      "created_at": "2026-12-01T10:18:50+00:00",
+      "updated_at": "2026-12-05T10:14:36+00:00",
+      "draft": false,
+      "commits": 2,
+      "changed_files": 2,
+      "additions": 64,
+      "deletions": 39,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -37,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "5608e1b17c47bf963ca7ab0568b7c8409e8b816a",
+      "fetched_sha": "5608e1b17c47bf963ca7ab0568b7c8409e8b816a",
+      "result": "pending"
+    },
+    {
+      "number": 127865,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127865",
+      "title": "net: lib: coap: Reject critical options with an invalid length",
+      "status": "ready",
+      "author": "rlubos",
+      "assignees": [
+        "jukkar"
+      ],
+      "approvers": [
+        "jukkar",
+        "pdgendt"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "net/coap-critical-option-length",
+        "sha": "c049aeb2a847e3ee5569f7419dbcde0205d4ed2f",
+        "repo": "rlubos/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "ai-review",
+        "area: Networking",
+        "area: Tests",
+        "size: XL"
+      ],
+      "created_at": "2026-12-01T15:56:19+00:00",
+      "updated_at": "2026-12-06T13:38:23+00:00",
+      "draft": false,
+      "commits": 7,
+      "changed_files": 6,
+      "additions": 607,
+      "deletions": 24,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -32,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "c049aeb2a847e3ee5569f7419dbcde0205d4ed2f",
+      "fetched_sha": "c049aeb2a847e3ee5569f7419dbcde0205d4ed2f",
+      "result": "pending"
+    },
+    {
+      "number": 127867,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127867",
+      "title": "net: pkt_filter: add ICMP match conditions",
+      "status": "ready",
+      "author": "tpambor",
+      "assignees": [
+        "jukkar",
+        "rlubos"
+      ],
+      "approvers": [
+        "jukkar",
+        "rlubos"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "npf-icmp",
+        "sha": "7b50f12e8b2e3728f5edb9661befedbfd114c668",
+        "repo": "tpambor/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "Release",
+        "area: Networking",
+        "area: Samples",
+        "area: Tests",
+        "size: XL"
+      ],
+      "created_at": "2026-12-01T16:05:57+00:00",
+      "updated_at": "2026-12-05T10:28:53+00:00",
+      "draft": false,
+      "commits": 8,
+      "changed_files": 21,
+      "additions": 897,
+      "deletions": 142,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -31,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "7b50f12e8b2e3728f5edb9661befedbfd114c668",
+      "fetched_sha": "7b50f12e8b2e3728f5edb9661befedbfd114c668",
+      "result": "pending"
+    },
+    {
+      "number": 127988,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127988",
+      "title": "boards: beagle: beagleconnect_zepto: fix ADC channel unit addresses",
+      "status": "ready",
+      "author": "soumya-TI",
+      "assignees": [
+        "Ayush1325",
+        "jadonk"
+      ],
+      "approvers": [
+        "Ayush1325",
+        "glneo"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "dev_beagle_fix",
+        "sha": "e121c8dc6d4b75b29a6a80d8c89b01c496d7fc15",
+        "repo": "soumya-TI/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "platform: BeagleBoard",
+        "size: S"
+      ],
+      "created_at": "2026-12-02T11:15:05+00:00",
+      "updated_at": "2026-12-03T12:30:48+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 3,
+      "deletions": 3,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -12,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "e121c8dc6d4b75b29a6a80d8c89b01c496d7fc15",
+      "fetched_sha": "e121c8dc6d4b75b29a6a80d8c89b01c496d7fc15",
+      "result": "pending"
+    },
+    {
+      "number": 127999,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127999",
+      "title": "net: mqtt, tls: do not log errors when the network interface is down",
+      "status": "ready",
+      "author": "simonduq",
+      "assignees": [
+        "jukkar",
+        "rlubos"
+      ],
+      "approvers": [
+        "jukkar",
+        "rlubos"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "mqtt_netdown_errors",
+        "sha": "33a750fe76f67a4c277e831c852c8404785ee4b2",
+        "repo": "simonduq/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "Release",
+        "area: Networking",
+        "area: Sockets",
+        "area: Tests",
+        "size: L"
+      ],
+      "created_at": "2026-12-02T12:29:40+00:00",
+      "updated_at": "2026-12-05T07:34:40+00:00",
+      "draft": false,
+      "commits": 5,
+      "changed_files": 5,
+      "additions": 174,
+      "deletions": 19,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -11,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "33a750fe76f67a4c277e831c852c8404785ee4b2",
+      "fetched_sha": "33a750fe76f67a4c277e831c852c8404785ee4b2",
+      "result": "pending"
+    }
+  ]
+}
