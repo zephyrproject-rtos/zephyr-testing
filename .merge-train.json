@@ -1,0 +1,1421 @@
+{
+  "schema": 1,
+  "created_at": "2026-12-08T23:05:28+00:00",
+  "target": "main",
+  "remote": "upstream",
+  "status": "ready",
+  "branch": "integration/main-2026-12-08",
+  "base": "8b1b6814f2457bc089dd8e00f57e2f7407075262",
+  "merge_list": {
+    "updated": "2026-12-08T22:45:30.544882+00:00",
+    "freeze_mode": false,
+    "latest_tag": "v4.5.0",
+    "review_window_biz_hours": 48,
+    "review_window_trivial_hours": 4,
+    "count": 151,
+    "source": "https://merge-list.zephyrproject.io/merge_list.json",
+    "fetched_at": "2026-12-08T23:05:23+00:00"
+  },
+  "pull_requests": [
+    {
+      "number": 109204,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/109204",
+      "title": "drivers: sensor: mlx90632: add Melexis MLX90632 IR sensor driver",
+      "status": "ready",
+      "author": "Mic-Tave",
+      "assignees": [
+        "MaureenHelm"
+      ],
+      "approvers": [
+        "MaureenHelm",
+        "jilaypandya"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "main",
+        "sha": "2dd1b1a13d0368c28e80f85d9df40af6e2f9816e",
+        "repo": "Polimi-Data-Scientists-PMDS/mlx90632_driver"
+      },
+      "milestone": "v4.6.0",
+      "labels": [
+        "area: Devicetree Binding",
+        "area: Sensors",
+        "area: Tests",
+        "size: XL"
+      ],
+      "created_at": "2026-05-15T09:43:04+00:00",
+      "updated_at": "2026-12-08T19:41:40+00:00",
+      "draft": false,
+      "commits": 3,
+      "changed_files": 8,
+      "additions": 1122,
+      "deletions": 0,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -3492,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "2dd1b1a13d0368c28e80f85d9df40af6e2f9816e",
+      "fetched_sha": "2dd1b1a13d0368c28e80f85d9df40af6e2f9816e",
+      "result": "pending"
+    },
+    {
+      "number": 118777,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/118777",
+      "title": "drivers: sensor: rakwireless: add RAK12035 soil moisture driver",
+      "status": "ready",
+      "author": "flwb-li",
+      "assignees": [
+        "MaureenHelm"
+      ],
+      "approvers": [
+        "MaureenHelm",
+        "juanjin-dev"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "drivers-sensor-rak12035",
+        "sha": "c095bd00a6a332722f9951014a573df42ad19677",
+        "repo": "flwb-li/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Devicetree Binding",
+        "area: Documentation Infrastructure",
+        "area: Sensors",
+        "area: Tests",
+        "size: XL"
+      ],
+      "created_at": "2026-09-11T02:41:33+00:00",
+      "updated_at": "2026-12-08T20:16:38+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 19,
+      "additions": 1240,
+      "deletions": 0,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -1460,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "c095bd00a6a332722f9951014a573df42ad19677",
+      "fetched_sha": "c095bd00a6a332722f9951014a573df42ad19677",
+      "result": "pending"
+    },
+    {
+      "number": 119306,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/119306",
+      "title": "drivers: gpio: ti: mspm0: add AM13E GPIO support",
+      "status": "ready",
+      "author": "Aman-Lachhiramka-ti",
+      "assignees": [
+        "glneo",
+        "ssekar15"
+      ],
+      "approvers": [
+        "glneo",
+        "s-m33r"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "am13-gpio-driver",
+        "sha": "8c7c33214cfadac25a1a1c9d6112999f3793f594",
+        "repo": "Aman-Lachhiramka-ti/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "area: Devicetree Binding",
+        "area: GPIO",
+        "area: Pinctrl",
+        "area: Tests",
+        "platform: TI AM13",
+        "platform: TI MSPM",
+        "size: L"
+      ],
+      "created_at": "2026-09-16T10:21:26+00:00",
+      "updated_at": "2026-12-08T15:38:30+00:00",
+      "draft": false,
+      "commits": 6,
+      "changed_files": 8,
+      "additions": 183,
+      "deletions": 18,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -1380,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "8c7c33214cfadac25a1a1c9d6112999f3793f594",
+      "fetched_sha": "8c7c33214cfadac25a1a1c9d6112999f3793f594",
+      "result": "pending"
+    },
+    {
+      "number": 123500,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/123500",
+      "title": "fs: add fs_getattr() to query file attributes",
+      "status": "ready",
+      "author": "lilithxxx",
+      "assignees": [
+        "de-nordic"
+      ],
+      "approvers": [
+        "de-nordic",
+        "henrikbrixandersen"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "fs_mtime",
+        "sha": "420f553cdfa023099a11523c4add3834b8f31942",
+        "repo": "lilithxxx/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "Release",
+        "area: File System",
+        "area: Tests",
+        "size: L"
+      ],
+      "created_at": "2026-10-25T16:06:03+00:00",
+      "updated_at": "2026-12-08T17:57:11+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 14,
+      "additions": 288,
+      "deletions": 1,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -719,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "420f553cdfa023099a11523c4add3834b8f31942",
+      "fetched_sha": "420f553cdfa023099a11523c4add3834b8f31942",
+      "result": "pending"
+    },
+    {
+      "number": 124682,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/124682",
+      "title": "drivers: sensor: Reduce code size for sensor helper function",
+      "status": "ready",
+      "author": "Liam-Ogletree",
+      "assignees": [
+        "MaureenHelm"
+      ],
+      "approvers": [
+        "MaureenHelm",
+        "teburd"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "drivers_sensor_helper_function",
+        "sha": "d2d8d2e36edc9c653b12d4ae30980a7b7dc61bcd",
+        "repo": "Liam-Ogletree/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Sensors"
+      ],
+      "created_at": "2026-11-05T00:23:48+00:00",
+      "updated_at": "2026-12-08T21:46:04+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 14,
+      "deletions": 9,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -509,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": false,
+      "ci_age_days": 33,
+      "frozen": false,
+      "head_sha": "d2d8d2e36edc9c653b12d4ae30980a7b7dc61bcd",
+      "fetched_sha": "d2d8d2e36edc9c653b12d4ae30980a7b7dc61bcd",
+      "result": "pending"
+    },
+    {
+      "number": 126244,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/126244",
+      "title": "MAINTAINERS: add Manimaran-A as Microchip MEC maintainer",
+      "status": "ready",
+      "author": "Manimaran-A",
+      "assignees": [
+        "MaureenHelm",
+        "nashif"
+      ],
+      "approvers": [
+        "MaureenHelm",
+        "albertofloyd",
+        "scottwcpg"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "maintainers-mec-maintainer",
+        "sha": "a89ce9c1898f262f8f8cc3b79f6d98cf22963b82",
+        "repo": "MicrochipTech/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: MAINTAINER File",
+        "size: XS"
+      ],
+      "created_at": "2026-11-18T08:29:48+00:00",
+      "updated_at": "2026-12-08T18:21:52+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 1,
+      "deletions": 1,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -302,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "a89ce9c1898f262f8f8cc3b79f6d98cf22963b82",
+      "fetched_sha": "a89ce9c1898f262f8f8cc3b79f6d98cf22963b82",
+      "result": "pending"
+    },
+    {
+      "number": 126670,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/126670",
+      "title": "posix: Fix pthread_condattr_init on uninitialized storage",
+      "status": "ready",
+      "author": "EI-77",
+      "assignees": [
+        "cfriedt"
+      ],
+      "approvers": [
+        "cfriedt",
+        "harshitnub077",
+        "ljd42"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "fix/pthread-condattr-init",
+        "sha": "b9d80e3c7acb021db941c857155ce211d82c88e8",
+        "repo": "EI-77/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: POSIX",
+        "area: Tests",
+        "size: M"
+      ],
+      "created_at": "2026-11-22T07:00:43+00:00",
+      "updated_at": "2026-12-08T17:34:00+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 2,
+      "additions": 20,
+      "deletions": 6,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -239,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "b9d80e3c7acb021db941c857155ce211d82c88e8",
+      "fetched_sha": "b9d80e3c7acb021db941c857155ce211d82c88e8",
+      "result": "pending"
+    },
+    {
+      "number": 126944,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/126944",
+      "title": "Bluetooth: Mesh: Do not hold the adv for proxy relay sends",
+      "status": "ready",
+      "author": "Moret84",
+      "assignees": [
+        "alxelax"
+      ],
+      "approvers": [
+        "alxelax",
+        "jhedberg"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "mesh-proxy-relay-no-adv-ref",
+        "sha": "2e635c1f53d689afcbc4ed6d2a181fb666122d92",
+        "repo": "Moret84/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Bluetooth",
+        "area: Bluetooth Mesh",
+        "area: Tests",
+        "platform: nRF BSIM",
+        "size: L"
+      ],
+      "created_at": "2026-11-24T14:49:35+00:00",
+      "updated_at": "2026-12-08T20:02:50+00:00",
+      "draft": false,
+      "commits": 2,
+      "changed_files": 3,
+      "additions": 119,
+      "deletions": 15,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -199,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "2e635c1f53d689afcbc4ed6d2a181fb666122d92",
+      "fetched_sha": "2e635c1f53d689afcbc4ed6d2a181fb666122d92",
+      "result": "pending"
+    },
+    {
+      "number": 127459,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127459",
+      "title": "arch: riscv: add SBI Base support and capability discovery",
+      "status": "ready",
+      "author": "carlocaione",
+      "assignees": [
+        "fkokosinski"
+      ],
+      "approvers": [
+        "fkokosinski",
+        "maass-hamburg",
+        "onaffaa"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "riscv/sbi-discovery",
+        "sha": "a4db19ad5ad2f5e74eedb6ea84576c93b08c7b15",
+        "repo": "carlocaione/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "Release",
+        "ai-review",
+        "area: Architectures",
+        "area: Boards/SoCs",
+        "area: PM CPU ops",
+        "area: RISCV",
+        "area: Tests",
+        "area: Timer",
+        "size: L"
+      ],
+      "created_at": "2026-11-28T08:08:03+00:00",
+      "updated_at": "2026-12-08T16:05:54+00:00",
+      "draft": false,
+      "commits": 4,
+      "changed_files": 13,
+      "additions": 300,
+      "deletions": 92,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -119,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "a4db19ad5ad2f5e74eedb6ea84576c93b08c7b15",
+      "fetched_sha": "a4db19ad5ad2f5e74eedb6ea84576c93b08c7b15",
+      "result": "pending"
+    },
+    {
+      "number": 127487,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127487",
+      "title": "boards: seeed: wio_wm1110_dev_kit: remove magn0 alias",
+      "status": "ready",
+      "author": "DaAwesomeP",
+      "assignees": [],
+      "approvers": [
+        "MaureenHelm",
+        "nordicjm"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "DaAwesomeP-fix-no-magn-wio_wm1110_dev_kit",
+        "sha": "b18b0d4a7b252ac0dc9d304ab1b828116bfb17eb",
+        "repo": "mitmedialab/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "platform: Seeed Studio",
+        "size: XS"
+      ],
+      "created_at": "2026-11-28T20:20:22+00:00",
+      "updated_at": "2026-12-08T20:27:42+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 0,
+      "deletions": 1,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -119,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "b18b0d4a7b252ac0dc9d304ab1b828116bfb17eb",
+      "fetched_sha": "b18b0d4a7b252ac0dc9d304ab1b828116bfb17eb",
+      "result": "pending"
+    },
+    {
+      "number": 127515,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127515",
+      "title": "boards: st: stm32l496g_disco: add orange LD1 on MFX GPIO4",
+      "status": "ready",
+      "author": "andrey-starodubtsev",
+      "assignees": [
+        "erwango"
+      ],
+      "approvers": [
+        "djiatsaf-st",
+        "erwango"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "boards/stm32l496g_disco/leds",
+        "sha": "415d559519951b7c1fdc5eae8d5db47cffe3731b",
+        "repo": "andrey-starodubtsev/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "area: GPIO",
+        "platform: STM32",
+        "size: L"
+      ],
+      "created_at": "2026-11-29T10:03:39+00:00",
+      "updated_at": "2026-12-08T17:30:32+00:00",
+      "draft": false,
+      "commits": 3,
+      "changed_files": 3,
+      "additions": 44,
+      "deletions": 15,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -119,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "415d559519951b7c1fdc5eae8d5db47cffe3731b",
+      "fetched_sha": "415d559519951b7c1fdc5eae8d5db47cffe3731b",
+      "result": "pending"
+    },
+    {
+      "number": 127535,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127535",
+      "title": "MAINTAINERS: Cover VirtIO device drivers",
+      "status": "ready",
+      "author": "hongquan-prog",
+      "assignees": [
+        "MaureenHelm",
+        "nashif"
+      ],
+      "approvers": [
+        "MaureenHelm",
+        "nashif"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "maintainers/virtio-driver-coverage",
+        "sha": "fc8408239a0ec827d82cc48a16138b5d9ba34541",
+        "repo": "hongquan-prog/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: MAINTAINER File",
+        "size: S"
+      ],
+      "created_at": "2026-11-29T16:16:41+00:00",
+      "updated_at": "2026-12-08T18:05:50+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 5,
+      "deletions": 0,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -119,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "fc8408239a0ec827d82cc48a16138b5d9ba34541",
+      "fetched_sha": "fc8408239a0ec827d82cc48a16138b5d9ba34541",
+      "result": "pending"
+    },
+    {
+      "number": 127623,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127623",
+      "title": "tests: ram_context_for_isr: pick a free test IRQ on NPCK6",
+      "status": "ready",
+      "author": "kartben",
+      "assignees": [
+        "tejlmand"
+      ],
+      "approvers": [
+        "MaureenHelm",
+        "tejlmand"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "ram-context-isr-npck6",
+        "sha": "faf826d196bd883f429da841a18f1b878f3802b9",
+        "repo": "kartben/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Build System",
+        "area: Tests",
+        "size: S"
+      ],
+      "created_at": "2026-11-30T10:17:27+00:00",
+      "updated_at": "2026-12-08T20:39:43+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 2,
+      "deletions": 2,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -106,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "faf826d196bd883f429da841a18f1b878f3802b9",
+      "fetched_sha": "faf826d196bd883f429da841a18f1b878f3802b9",
+      "result": "pending"
+    },
+    {
+      "number": 127891,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127891",
+      "title": "tests: drivers: spi: spi_loopback: skip cb_short on -ENOSYS",
+      "status": "ready",
+      "author": "jetpax",
+      "assignees": [],
+      "approvers": [
+        "MaureenHelm",
+        "nashif"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "spi-loopback-enosys",
+        "sha": "2287edd54c4ea4bd0278e4fc477accf68b8454a1",
+        "repo": "jetpax/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: SPI",
+        "area: Tests",
+        "size: XS"
+      ],
+      "created_at": "2026-12-01T18:59:11+00:00",
+      "updated_at": "2026-12-08T19:29:24+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 1,
+      "deletions": 1,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -75,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "2287edd54c4ea4bd0278e4fc477accf68b8454a1",
+      "fetched_sha": "2287edd54c4ea4bd0278e4fc477accf68b8454a1",
+      "result": "pending"
+    },
+    {
+      "number": 127893,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127893",
+      "title": "scripts: get_maintainer: fix path matching on Windows",
+      "status": "ready",
+      "author": "ozanagma",
+      "assignees": [
+        "MaureenHelm",
+        "nashif"
+      ],
+      "approvers": [
+        "MaureenHelm",
+        "nashif"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "scripts-get-maintainer-windows-paths",
+        "sha": "844101a966884b9537c5f48dce4ca7bc15523932",
+        "repo": "ozanagma/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "ai-review",
+        "area: MAINTAINER File",
+        "size: M"
+      ],
+      "created_at": "2026-12-01T19:22:21+00:00",
+      "updated_at": "2026-12-08T18:18:48+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 8,
+      "deletions": 5,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -75,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "844101a966884b9537c5f48dce4ca7bc15523932",
+      "fetched_sha": "844101a966884b9537c5f48dce4ca7bc15523932",
+      "result": "pending"
+    },
+    {
+      "number": 128230,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128230",
+      "title": "net: if: make the TX timestamp thread priority configurable",
+      "status": "ready",
+      "author": "glenn-andrews",
+      "assignees": [
+        "jukkar",
+        "rlubos"
+      ],
+      "approvers": [
+        "jukkar",
+        "rlubos"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "up/net-tx-ts-thread-prio",
+        "sha": "07a6d47308f839d0e306749cdf7f903a98c5e258",
+        "repo": "Sonance-Electronics/lib-zephyrproject-sonance"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Networking",
+        "size: M"
+      ],
+      "created_at": "2026-12-03T21:05:07+00:00",
+      "updated_at": "2026-12-08T17:06:20+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 2,
+      "additions": 37,
+      "deletions": 1,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -25,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "07a6d47308f839d0e306749cdf7f903a98c5e258",
+      "fetched_sha": "07a6d47308f839d0e306749cdf7f903a98c5e258",
+      "result": "pending"
+    },
+    {
+      "number": 128271,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128271",
+      "title": "arch: arm64: fix .ramfunc alignment and MMU attributes",
+      "status": "ready",
+      "author": "yangcd270",
+      "assignees": [
+        "wearyzen"
+      ],
+      "approvers": [
+        "dcpleung",
+        "wearyzen"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "arch_dev",
+        "sha": "1a3c0cb149ea82468c82232578e01eab1ae65a2c",
+        "repo": "yangcd270/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: ARM64",
+        "area: Architectures",
+        "area: Tests",
+        "size: M"
+      ],
+      "created_at": "2026-12-04T11:38:30+00:00",
+      "updated_at": "2026-12-08T19:34:47+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 5,
+      "additions": 20,
+      "deletions": 5,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -11,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "1a3c0cb149ea82468c82232578e01eab1ae65a2c",
+      "fetched_sha": "1a3c0cb149ea82468c82232578e01eab1ae65a2c",
+      "result": "pending"
+    },
+    {
+      "number": 128317,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128317",
+      "title": " drivers: wifi: airoc: fix packet handling and event thread startup",
+      "status": "ready",
+      "author": "hongquan-prog",
+      "assignees": [
+        "sreeramIfx",
+        "teburd"
+      ],
+      "approvers": [
+        "jukkar",
+        "teburd",
+        "zevorn"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "fix/airoc-wifi-common",
+        "sha": "2638d7da6e17e2b633b379f3de804b55f5c0be22",
+        "repo": "hongquan-prog/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Wi-Fi",
+        "platform: Infineon",
+        "size: L"
+      ],
+      "created_at": "2026-12-04T16:33:03+00:00",
+      "updated_at": "2026-12-08T02:25:45+00:00",
+      "draft": false,
+      "commits": 6,
+      "changed_files": 3,
+      "additions": 52,
+      "deletions": 39,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -6,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "2638d7da6e17e2b633b379f3de804b55f5c0be22",
+      "fetched_sha": "2638d7da6e17e2b633b379f3de804b55f5c0be22",
+      "result": "pending"
+    },
+    {
+      "number": 128324,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128324",
+      "title": "arch: arc: Fix undefined id in arc_vpx_unlock",
+      "status": "ready",
+      "author": "onaffaa",
+      "assignees": [
+        "evgeniy-paltsev",
+        "ruuddw"
+      ],
+      "approvers": [
+        "abrodkin",
+        "ruuddw"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "onaffaa/undefined_id_arc_vpx_unlock",
+        "sha": "ea092423cc740ab655bd36c7d005c78607029bf3",
+        "repo": "onaffaa/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: ARC",
+        "size: S"
+      ],
+      "created_at": "2026-12-04T18:38:08+00:00",
+      "updated_at": "2026-12-07T09:24:53+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 2,
+      "deletions": 1,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -4,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "ea092423cc740ab655bd36c7d005c78607029bf3",
+      "fetched_sha": "ea092423cc740ab655bd36c7d005c78607029bf3",
+      "result": "pending"
+    },
+    {
+      "number": 128326,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128326",
+      "title": "soc: espressif: fix kconfig prompt length and defconfig symbol",
+      "status": "ready",
+      "author": "sylvioalves",
+      "assignees": [
+        "sylvioalves"
+      ],
+      "approvers": [
+        "marekmatej",
+        "nordicjm",
+        "wmrsouza"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "bugfix/espressif-kconfig-compliance",
+        "sha": "9859a955a6d3b507a920de41a2ab4f57b9b916b8",
+        "repo": "sylvioalves/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "area: Devicetree Binding",
+        "area: Timer",
+        "platform: ESP32",
+        "platforms: RISCV",
+        "size: M"
+      ],
+      "created_at": "2026-12-04T19:07:07+00:00",
+      "updated_at": "2026-12-08T16:10:16+00:00",
+      "draft": false,
+      "commits": 3,
+      "changed_files": 11,
+      "additions": 18,
+      "deletions": 13,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -3,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "9859a955a6d3b507a920de41a2ab4f57b9b916b8",
+      "fetched_sha": "9859a955a6d3b507a920de41a2ab4f57b9b916b8",
+      "result": "pending"
+    },
+    {
+      "number": 128327,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128327",
+      "title": "boards: shields: st_b_cams_imx_mb1854: guard Kconfig.defconfig",
+      "status": "ready",
+      "author": "rbbrns",
+      "assignees": [
+        "kartben"
+      ],
+      "approvers": [
+        "erwango",
+        "kartben"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "fix-st_b_cams_imx_mb1854-kconfig",
+        "sha": "75b14114164dfd61ee1bcc2f28c0857e9a0346f7",
+        "repo": "rbbrns/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "area: Shields",
+        "size: S"
+      ],
+      "created_at": "2026-12-04T19:28:19+00:00",
+      "updated_at": "2026-12-08T16:00:00+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 4,
+      "deletions": 0,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -3,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "75b14114164dfd61ee1bcc2f28c0857e9a0346f7",
+      "fetched_sha": "75b14114164dfd61ee1bcc2f28c0857e9a0346f7",
+      "result": "pending"
+    },
+    {
+      "number": 128328,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128328",
+      "title": "drivers: watchdog: npcx: fix inverted min_wnd_t calculation",
+      "status": "ready",
+      "author": "rbbrns",
+      "assignees": [
+        "ChiHuaL",
+        "MulinChao"
+      ],
+      "approvers": [
+        "ChiHuaL",
+        "fabiobaltieri"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "fix-wdt-npcx-min-wnd",
+        "sha": "159b1357a3187bce7b8d6be121a0461f3c52c9d7",
+        "repo": "rbbrns/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Watchdog",
+        "platform: Nuvoton NPCX",
+        "size: S"
+      ],
+      "created_at": "2026-12-04T19:39:28+00:00",
+      "updated_at": "2026-12-07T05:34:57+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 2,
+      "deletions": 2,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -3,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "159b1357a3187bce7b8d6be121a0461f3c52c9d7",
+      "fetched_sha": "159b1357a3187bce7b8d6be121a0461f3c52c9d7",
+      "result": "pending"
+    },
+    {
+      "number": 128655,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128655",
+      "title": "ci: bsim: Skip publishing results of cancelled runs",
+      "status": "ready",
+      "author": "jhedberg",
+      "assignees": [
+        "nashif",
+        "stephanosio"
+      ],
+      "approvers": [
+        "aescolar",
+        "fabiobaltieri",
+        "nashif"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "ci-bsim-publish-skip-cancelled",
+        "sha": "bd7d2320c7b0a7677f1d952a864f2d13e8021c63",
+        "repo": "jhedberg/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "Trivial",
+        "ai-review",
+        "area: Continuous Integration",
+        "platform: nRF BSIM",
+        "size: S"
+      ],
+      "created_at": "2026-12-08T10:56:51+00:00",
+      "updated_at": "2026-12-08T12:45:47+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 3,
+      "deletions": 1,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -7,
+      "hotfix": false,
+      "trivial": true,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "bd7d2320c7b0a7677f1d952a864f2d13e8021c63",
+      "fetched_sha": "bd7d2320c7b0a7677f1d952a864f2d13e8021c63",
+      "result": "pending"
+    },
+    {
+      "number": 128684,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128684",
+      "title": "boards: st: *h7p: fix incorrect clock gates for ADC34",
+      "status": "ready",
+      "author": "mathieuchopstm",
+      "assignees": [
+        "erwango"
+      ],
+      "approvers": [
+        "avolmat-st",
+        "erwango",
+        "gautierg-st",
+        "rgallaispou"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "topic/stm32h7p_adc34_clocks_fix",
+        "sha": "9e6e7426d244d437297c29f5766d530e44ef4740",
+        "repo": "mathieuchopstm/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "Trivial",
+        "area: Boards/SoCs",
+        "platform: STM32",
+        "size: S"
+      ],
+      "created_at": "2026-12-08T14:29:32+00:00",
+      "updated_at": "2026-12-08T14:33:45+00:00",
+      "draft": false,
+      "commits": 2,
+      "changed_files": 2,
+      "additions": 2,
+      "deletions": 2,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -4,
+      "hotfix": false,
+      "trivial": true,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "9e6e7426d244d437297c29f5766d530e44ef4740",
+      "fetched_sha": "9e6e7426d244d437297c29f5766d530e44ef4740",
+      "result": "pending"
+    }
+  ]
+}
