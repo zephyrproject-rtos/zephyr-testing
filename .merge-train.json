@@ -1,0 +1,1389 @@
+{
+  "schema": 1,
+  "created_at": "2026-12-09T19:25:24+00:00",
+  "target": "main",
+  "remote": "upstream",
+  "status": "ready",
+  "branch": "integration/main-2026-12-09",
+  "base": "584f5160ebfce7e23a3b870f1848594c143890ff",
+  "merge_list": {
+    "updated": "2026-12-09T19:18:02.055986+00:00",
+    "freeze_mode": false,
+    "latest_tag": "v4.5.0",
+    "review_window_biz_hours": 48,
+    "review_window_trivial_hours": 4,
+    "count": 137,
+    "source": "https://merge-list.zephyrproject.io/merge_list.json",
+    "fetched_at": "2026-12-09T19:25:20+00:00"
+  },
+  "pull_requests": [
+    {
+      "number": 116508,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/116508",
+      "title": "drivers: counter: xec: implement low power mode",
+      "status": "ready",
+      "author": "Manimaran-A",
+      "assignees": [
+        "jvasanth1",
+        "scottwcpg"
+      ],
+      "approvers": [
+        "jvasanth1",
+        "scottwcpg"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "xec_counter_lp",
+        "sha": "b2438d2be23fb6056423ee742f25ad1c7cace73b",
+        "repo": "MicrochipTech/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "area: Counter",
+        "area: Tests",
+        "area: Timer",
+        "platform: Microchip MEC",
+        "platform: Microchip PIC32",
+        "size: L"
+      ],
+      "created_at": "2026-08-17T17:25:15+00:00",
+      "updated_at": "2026-12-09T19:00:19+00:00",
+      "draft": false,
+      "commits": 2,
+      "changed_files": 6,
+      "additions": 124,
+      "deletions": 4,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -1921,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "b2438d2be23fb6056423ee742f25ad1c7cace73b",
+      "fetched_sha": "b2438d2be23fb6056423ee742f25ad1c7cace73b",
+      "result": "pending"
+    },
+    {
+      "number": 119588,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/119588",
+      "title": "soc: st: n6: Allow control of external SMPS voltage scale",
+      "status": "ready",
+      "author": "ABESTM",
+      "assignees": [
+        "erwango"
+      ],
+      "approvers": [
+        "erwango",
+        "mathieuchopstm"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "stm32n6_smps_scaling",
+        "sha": "dfbf84d8db847d7814054b147abe350631018d98",
+        "repo": "ABESTM/zephyr"
+      },
+      "milestone": "v4.6.0",
+      "labels": [
+        "Release",
+        "area: Boards/SoCs",
+        "area: Devicetree Binding",
+        "area: Power Management",
+        "platform: STM32",
+        "size: L"
+      ],
+      "created_at": "2026-09-18T12:47:55+00:00",
+      "updated_at": "2026-12-09T17:31:31+00:00",
+      "draft": false,
+      "commits": 2,
+      "changed_files": 6,
+      "additions": 152,
+      "deletions": 2,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -1350,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "dfbf84d8db847d7814054b147abe350631018d98",
+      "fetched_sha": "dfbf84d8db847d7814054b147abe350631018d98",
+      "result": "pending"
+    },
+    {
+      "number": 121017,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/121017",
+      "title": "drivers: virtio: allocate virtqueues statically",
+      "status": "ready",
+      "author": "maass-hamburg",
+      "assignees": [
+        "fkokosinski",
+        "tgorochowik"
+      ],
+      "approvers": [
+        "fkokosinski",
+        "hongquan-prog"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "virtio_static_virtqueues",
+        "sha": "0c6455986437e587ffe391462501c0aabae0fe87",
+        "repo": "maass-hamburg/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Crypto / RNG",
+        "area: Disk Access",
+        "area: Ethernet",
+        "area: File System",
+        "area: GPIO",
+        "area: I2C",
+        "area: Input",
+        "area: SPI",
+        "area: Tests",
+        "area: VIRTIO",
+        "size: XL"
+      ],
+      "created_at": "2026-10-01T16:41:15+00:00",
+      "updated_at": "2026-12-09T15:38:41+00:00",
+      "draft": false,
+      "commits": 3,
+      "changed_files": 22,
+      "additions": 431,
+      "deletions": 409,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -1128,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "0c6455986437e587ffe391462501c0aabae0fe87",
+      "fetched_sha": "0c6455986437e587ffe391462501c0aabae0fe87",
+      "result": "pending"
+    },
+    {
+      "number": 121730,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/121730",
+      "title": "net: http: server: ensure that resources are also freed for the fallback resource",
+      "status": "ready",
+      "author": "Larsjep",
+      "assignees": [
+        "jukkar",
+        "rlubos"
+      ],
+      "approvers": [
+        "jukkar",
+        "rlubos"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "dev/http_server_fallback_free",
+        "sha": "86bef7b59180e2cffbe68fee446c61b98faba3d1",
+        "repo": "Larsjep/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "ai-review",
+        "area: HTTP",
+        "area: Networking",
+        "area: Tests",
+        "size: L"
+      ],
+      "created_at": "2026-10-09T16:33:24+00:00",
+      "updated_at": "2026-12-09T16:23:19+00:00",
+      "draft": false,
+      "commits": 3,
+      "changed_files": 2,
+      "additions": 175,
+      "deletions": 24,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -980,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "86bef7b59180e2cffbe68fee446c61b98faba3d1",
+      "fetched_sha": "86bef7b59180e2cffbe68fee446c61b98faba3d1",
+      "result": "pending"
+    },
+    {
+      "number": 124890,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/124890",
+      "title": "net: phy: add link speeds up to 400 Gbit/s",
+      "status": "ready",
+      "author": "maass-hamburg",
+      "assignees": [
+        "jukkar",
+        "rlubos"
+      ],
+      "approvers": [
+        "pdgendt",
+        "rlubos"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "phy_link_speed_10g_plus",
+        "sha": "aa86873489e734c547f2ed50692f5069222ed6cf",
+        "repo": "maass-hamburg/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Ethernet",
+        "area: Networking",
+        "size: M"
+      ],
+      "created_at": "2026-11-06T13:24:48+00:00",
+      "updated_at": "2026-12-09T17:46:59+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 17,
+      "deletions": 1,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -509,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "aa86873489e734c547f2ed50692f5069222ed6cf",
+      "fetched_sha": "aa86873489e734c547f2ed50692f5069222ed6cf",
+      "result": "pending"
+    },
+    {
+      "number": 124928,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/124928",
+      "title": "drivers: sensor: bme680: add bme688 and bme690 support",
+      "status": "ready",
+      "author": "sylvioalves",
+      "assignees": [
+        "MaureenHelm"
+      ],
+      "approvers": [
+        "MaureenHelm",
+        "wmrsouza"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "feature/bme690-support",
+        "sha": "a11aef70388c63dee4c94ae8cc3d90384245acc0",
+        "repo": "sylvioalves/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "Release",
+        "area: Devicetree Binding",
+        "area: Sensors",
+        "size: L"
+      ],
+      "created_at": "2026-11-06T19:08:45+00:00",
+      "updated_at": "2026-12-09T16:21:45+00:00",
+      "draft": false,
+      "commits": 4,
+      "changed_files": 9,
+      "additions": 263,
+      "deletions": 65,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -504,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "a11aef70388c63dee4c94ae8cc3d90384245acc0",
+      "fetched_sha": "a11aef70388c63dee4c94ae8cc3d90384245acc0",
+      "result": "pending"
+    },
+    {
+      "number": 126578,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/126578",
+      "title": "STM32H7P: introduce RTC support",
+      "status": "ready",
+      "author": "mathieuchopstm",
+      "assignees": [
+        "erwango"
+      ],
+      "approvers": [
+        "erwango",
+        "gautierg-st"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "topic/stm32h7p_upstream_rtc",
+        "sha": "a14d6fa08e8734cb40740b36152d619b0e99978c",
+        "repo": "mathieuchopstm/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "platform: STM32",
+        "size: M"
+      ],
+      "created_at": "2026-11-20T16:49:18+00:00",
+      "updated_at": "2026-12-08T15:20:29+00:00",
+      "draft": false,
+      "commits": 3,
+      "changed_files": 5,
+      "additions": 45,
+      "deletions": 0,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -2,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "a14d6fa08e8734cb40740b36152d619b0e99978c",
+      "fetched_sha": "a14d6fa08e8734cb40740b36152d619b0e99978c",
+      "result": "pending"
+    },
+    {
+      "number": 126591,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/126591",
+      "title": "drivers: i2c: i2c_dw: support IP configurations with SCL hold disabled",
+      "status": "ready",
+      "author": "danieldegrasse",
+      "assignees": [
+        "teburd"
+      ],
+      "approvers": [
+        "MaureenHelm",
+        "sudiiyengar-en",
+        "teburd"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "feature/i2c-dw-no-scl-hold",
+        "sha": "d6af9821d44f5968d29d73f18e39ddcc49705584",
+        "repo": "danieldegrasse/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: I2C",
+        "size: L"
+      ],
+      "created_at": "2026-11-20T19:00:53+00:00",
+      "updated_at": "2026-12-09T15:59:25+00:00",
+      "draft": false,
+      "commits": 2,
+      "changed_files": 2,
+      "additions": 157,
+      "deletions": 77,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -264,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "d6af9821d44f5968d29d73f18e39ddcc49705584",
+      "fetched_sha": "d6af9821d44f5968d29d73f18e39ddcc49705584",
+      "result": "pending"
+    },
+    {
+      "number": 126786,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/126786",
+      "title": "net_buf: zbus: align message buffer data to max_align_t",
+      "status": "ready",
+      "author": "malto101",
+      "assignees": [
+        "jhedberg"
+      ],
+      "approvers": [
+        "jhedberg",
+        "jukkar"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "net-buf-heap-align",
+        "sha": "0cb0423484571ce406b9492161074a4d6ed8398e",
+        "repo": "malto101/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "Release",
+        "ai-review",
+        "area: Networking Buffers",
+        "area: Samples",
+        "area: Tests",
+        "area: Zbus",
+        "size: L"
+      ],
+      "created_at": "2026-11-23T11:42:21+00:00",
+      "updated_at": "2026-12-09T16:21:48+00:00",
+      "draft": false,
+      "commits": 5,
+      "changed_files": 9,
+      "additions": 116,
+      "deletions": 13,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -247,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "0cb0423484571ce406b9492161074a4d6ed8398e",
+      "fetched_sha": "0cb0423484571ce406b9492161074a4d6ed8398e",
+      "result": "pending"
+    },
+    {
+      "number": 127119,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127119",
+      "title": "drivers: serial: esp32: read raw error flags in uart_esp32_err_check()",
+      "status": "ready",
+      "author": "starwey604",
+      "assignees": [
+        "sylvioalves"
+      ],
+      "approvers": [
+        "sylvioalves",
+        "wmrsouza"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "pr/esp32-uart-err-check",
+        "sha": "c55e9dbcf542f194109b91c7433773e2a763acab",
+        "repo": "starwey604/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: UART",
+        "platform: ESP32",
+        "size: L"
+      ],
+      "created_at": "2026-11-25T16:26:10+00:00",
+      "updated_at": "2026-12-09T16:35:52+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 2,
+      "additions": 62,
+      "deletions": 36,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -194,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "c55e9dbcf542f194109b91c7433773e2a763acab",
+      "fetched_sha": "c55e9dbcf542f194109b91c7433773e2a763acab",
+      "result": "pending"
+    },
+    {
+      "number": 127381,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127381",
+      "title": "net: ipv4: Carry the header options into the fragments",
+      "status": "ready",
+      "author": "jukkar",
+      "assignees": [
+        "rlubos"
+      ],
+      "approvers": [
+        "pdgendt",
+        "rlubos"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "fix/ipv4-fragment-options",
+        "sha": "5befe025692865d23f98617a3ceb63684d5ba439",
+        "repo": "jukkar/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Networking",
+        "area: Tests",
+        "size: XL"
+      ],
+      "created_at": "2026-11-27T13:37:32+00:00",
+      "updated_at": "2026-12-09T16:32:06+00:00",
+      "draft": false,
+      "commits": 4,
+      "changed_files": 2,
+      "additions": 736,
+      "deletions": 33,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -149,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "5befe025692865d23f98617a3ceb63684d5ba439",
+      "fetched_sha": "5befe025692865d23f98617a3ceb63684d5ba439",
+      "result": "pending"
+    },
+    {
+      "number": 127854,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127854",
+      "title": "dts: arm: st: wba: add specific stm32wba pinctrl yaml",
+      "status": "ready",
+      "author": "eszSTM",
+      "assignees": [
+        "erwango"
+      ],
+      "approvers": [
+        "erwango",
+        "mathieuchopstm"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "stm32wba_pinctrl_slewrate_limitation",
+        "sha": "537517840981482dea2880d725b83851538c5e0e",
+        "repo": "eszSTM/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "Release",
+        "area: Devicetree Binding",
+        "area: Pinctrl",
+        "manifest",
+        "manifest-hal_stm32",
+        "platform: STM32",
+        "size: M"
+      ],
+      "created_at": "2026-12-01T15:01:54+00:00",
+      "updated_at": "2026-12-09T16:44:43+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 4,
+      "additions": 30,
+      "deletions": 2,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -100,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "537517840981482dea2880d725b83851538c5e0e",
+      "fetched_sha": "537517840981482dea2880d725b83851538c5e0e",
+      "result": "pending"
+    },
+    {
+      "number": 128062,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128062",
+      "title": "drivers/boards: alif: add CRC support",
+      "status": "ready",
+      "author": "sudiiyengar-en",
+      "assignees": [
+        "thenguyenyf"
+      ],
+      "approvers": [
+        "RupeshKumar-AlifSemi",
+        "thenguyenyf"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "crc_support",
+        "sha": "07881aab4c716750cc5e0a4af8e0e70cdc4369c4",
+        "repo": "sudiiyengar-en/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "ai-review",
+        "area: Boards/SoCs",
+        "area: CRC",
+        "area: Clock Control",
+        "area: Devicetree Binding",
+        "platform: Alif Semiconductor",
+        "size: XL"
+      ],
+      "created_at": "2026-12-02T17:34:43+00:00",
+      "updated_at": "2026-12-09T17:35:23+00:00",
+      "draft": false,
+      "commits": 7,
+      "changed_files": 44,
+      "additions": 506,
+      "deletions": 0,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -65,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "07881aab4c716750cc5e0a4af8e0e70cdc4369c4",
+      "fetched_sha": "07881aab4c716750cc5e0a4af8e0e70cdc4369c4",
+      "result": "pending"
+    },
+    {
+      "number": 128229,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128229",
+      "title": "boards: espressif: use OpenOCD from the openocd-esp32 package",
+      "status": "ready",
+      "author": "tmedicci",
+      "assignees": [
+        "sylvioalves"
+      ],
+      "approvers": [
+        "marekmatej",
+        "sylvioalves",
+        "wmrsouza"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "boards/espressif-openocd-esp32",
+        "sha": "9e4a90a3fea19c854e3039631643adfeccb567f0",
+        "repo": "tmedicci/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "manifest",
+        "manifest-hal_espressif",
+        "platform: Arduino",
+        "platform: ESP32",
+        "platform: M5Stack",
+        "platform: RAKwireless",
+        "platform: Seeed Studio",
+        "platform: WE",
+        "platform: Waveshare",
+        "size: XL"
+      ],
+      "created_at": "2026-12-03T20:40:19+00:00",
+      "updated_at": "2026-12-09T16:45:47+00:00",
+      "draft": false,
+      "commits": 3,
+      "changed_files": 114,
+      "additions": 127,
+      "deletions": 577,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -46,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "9e4a90a3fea19c854e3039631643adfeccb567f0",
+      "fetched_sha": "9e4a90a3fea19c854e3039631643adfeccb567f0",
+      "result": "pending"
+    },
+    {
+      "number": 128231,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128231",
+      "title": "K3 DTSI Organization Cleanup",
+      "status": "ready",
+      "author": "glneo",
+      "assignees": [
+        "Ayush1325",
+        "jadonk"
+      ],
+      "approvers": [
+        "Ayush1325",
+        "soumya-TI"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "k3-dtsi-cleanup",
+        "sha": "bcff2d3a61805995da1583ad127066f5f27a7811",
+        "repo": "glneo/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "platform: BLIIoT",
+        "platform: BeagleBoard",
+        "platform: PHYTEC",
+        "platform: T3 Gemstone",
+        "platform: TI K3",
+        "size: XL"
+      ],
+      "created_at": "2026-12-03T21:42:16+00:00",
+      "updated_at": "2026-12-09T17:12:33+00:00",
+      "draft": false,
+      "commits": 14,
+      "changed_files": 38,
+      "additions": 705,
+      "deletions": 408,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -45,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "bcff2d3a61805995da1583ad127066f5f27a7811",
+      "fetched_sha": "bcff2d3a61805995da1583ad127066f5f27a7811",
+      "result": "pending"
+    },
+    {
+      "number": 128314,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128314",
+      "title": "net: lib: coap: client: support block offset",
+      "status": "ready",
+      "author": "maxd-nordic",
+      "assignees": [
+        "jukkar",
+        "rlubos"
+      ],
+      "approvers": [
+        "jukkar",
+        "rlubos"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "maxd/coap-client-starting-block-offset",
+        "sha": "8c88143b25c8d32087a2f5477899795785fcd16f",
+        "repo": "maxd-nordic/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "ai-review",
+        "area: Networking",
+        "area: Tests",
+        "size: XL"
+      ],
+      "created_at": "2026-12-04T15:32:01+00:00",
+      "updated_at": "2026-12-09T16:35:40+00:00",
+      "draft": false,
+      "commits": 4,
+      "changed_files": 13,
+      "additions": 1237,
+      "deletions": 62,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -27,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "8c88143b25c8d32087a2f5477899795785fcd16f",
+      "fetched_sha": "8c88143b25c8d32087a2f5477899795785fcd16f",
+      "result": "pending"
+    },
+    {
+      "number": 128527,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128527",
+      "title": "samples: shields: x_nucleo_iks4a1: standard_i3c: use common overlay",
+      "status": "ready",
+      "author": "mathieuchopstm",
+      "assignees": [
+        "kartben"
+      ],
+      "approvers": [
+        "djiatsaf-st",
+        "erwango",
+        "kartben",
+        "str4t0m"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "topic/st_iks4a1_sample_unified_overlay",
+        "sha": "c7abcdd4e2c815ee923c57e3b926b4e12c0dff7e",
+        "repo": "mathieuchopstm/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Samples",
+        "area: Shields",
+        "size: M"
+      ],
+      "created_at": "2026-12-07T16:00:02+00:00",
+      "updated_at": "2026-12-08T14:41:29+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 3,
+      "additions": 2,
+      "deletions": 27,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -3,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "c7abcdd4e2c815ee923c57e3b926b4e12c0dff7e",
+      "fetched_sha": "c7abcdd4e2c815ee923c57e3b926b4e12c0dff7e",
+      "result": "pending"
+    },
+    {
+      "number": 128529,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128529",
+      "title": "boards: wemos: esp32s2_lolin_mini: enable the usb otg controller",
+      "status": "ready",
+      "author": "florianschuele",
+      "assignees": [
+        "sylvioalves"
+      ],
+      "approvers": [
+        "roma-jam",
+        "sylvioalves"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "boards/wemos/esp32s2_lolin_mini-usb",
+        "sha": "ca0fc3d988951ed810813460cb0a9329a447e9f3",
+        "repo": "florianschuele/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "size: S"
+      ],
+      "created_at": "2026-12-07T16:04:52+00:00",
+      "updated_at": "2026-12-08T12:17:44+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 8,
+      "deletions": 0,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -2,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "ca0fc3d988951ed810813460cb0a9329a447e9f3",
+      "fetched_sha": "ca0fc3d988951ed810813460cb0a9329a447e9f3",
+      "result": "pending"
+    },
+    {
+      "number": 128530,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128530",
+      "title": "net: sockets: implement recvmsg() for socketpair",
+      "status": "ready",
+      "author": "yunsmall",
+      "assignees": [
+        "jukkar",
+        "rlubos"
+      ],
+      "approvers": [
+        "jukkar",
+        "rlubos"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "pr/net-socketpair-recvmsg",
+        "sha": "548b4d4e91da32e51928bfae505e1e706183577a",
+        "repo": "yunsmall/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Networking",
+        "area: Sockets",
+        "area: Tests",
+        "size: XL"
+      ],
+      "created_at": "2026-12-07T16:06:12+00:00",
+      "updated_at": "2026-12-09T10:15:59+00:00",
+      "draft": false,
+      "commits": 2,
+      "changed_files": 3,
+      "additions": 934,
+      "deletions": 63,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -3,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "548b4d4e91da32e51928bfae505e1e706183577a",
+      "fetched_sha": "548b4d4e91da32e51928bfae505e1e706183577a",
+      "result": "pending"
+    },
+    {
+      "number": 128536,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128536",
+      "title": "drivers: mspi: stm32: add missing include in shared header",
+      "status": "ready",
+      "author": "mathieuchopstm",
+      "assignees": [
+        "erwango"
+      ],
+      "approvers": [
+        "erwango",
+        "rgallaispou",
+        "str4t0m"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "topic/stm32_mspi_include_hal_header",
+        "sha": "74fa4c9cd4a86a399eeecfc649e19ce850decc58",
+        "repo": "mathieuchopstm/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: MSPI",
+        "platform: STM32",
+        "size: XS"
+      ],
+      "created_at": "2026-12-07T16:24:06+00:00",
+      "updated_at": "2026-12-07T18:20:24+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 1,
+      "deletions": 0,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -2,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "74fa4c9cd4a86a399eeecfc649e19ce850decc58",
+      "fetched_sha": "74fa4c9cd4a86a399eeecfc649e19ce850decc58",
+      "result": "pending"
+    },
+    {
+      "number": 128541,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128541",
+      "title": "drivers: intc: clic: preserve a0 across sys_trace_isr_enter",
+      "status": "ready",
+      "author": "VynDragon",
+      "assignees": [
+        "fkokosinski"
+      ],
+      "approvers": [
+        "fkokosinski",
+        "hongquan-prog",
+        "jimmyzhe"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "fix_trace_enter_clic",
+        "sha": "130881b5c48177f77380174f2d4e8a752f079391",
+        "repo": "VynDragon/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Interrupt Controller",
+        "bug",
+        "size: S"
+      ],
+      "created_at": "2026-12-07T17:02:41+00:00",
+      "updated_at": "2026-12-08T11:41:07+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 3,
+      "deletions": 0,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -2,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "130881b5c48177f77380174f2d4e8a752f079391",
+      "fetched_sha": "130881b5c48177f77380174f2d4e8a752f079391",
+      "result": "pending"
+    },
+    {
+      "number": 128543,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128543",
+      "title": "boards: st: doc: fix merged connector bullets for nucleo_h7",
+      "status": "ready",
+      "author": "seanlyon",
+      "assignees": [
+        "erwango"
+      ],
+      "approvers": [
+        "erwango",
+        "kartben"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "nucleo-h7-key-features",
+        "sha": "1a0846ac27d9a09133d13ed165f06232be43031b",
+        "repo": "seanlyon/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "platform: STM32",
+        "size: S"
+      ],
+      "created_at": "2026-12-07T17:24:29+00:00",
+      "updated_at": "2026-12-08T14:39:20+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 3,
+      "additions": 6,
+      "deletions": 3,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -1,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "1a0846ac27d9a09133d13ed165f06232be43031b",
+      "fetched_sha": "1a0846ac27d9a09133d13ed165f06232be43031b",
+      "result": "pending"
+    },
+    {
+      "number": 128544,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128544",
+      "title": "soc: renesas: ra: place FSP .version section for IAR",
+      "status": "ready",
+      "author": "felipe-iar",
+      "assignees": [
+        "KhiemNguyenT",
+        "khoa-nguyen-18",
+        "soburi"
+      ],
+      "approvers": [
+        "khoa-nguyen-18",
+        "thenguyenyf"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "soc-renesas-ra",
+        "sha": "090764a88438e8f01016ffce22003e1368b88afd",
+        "repo": "felipe-iar/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "platform: Renesas RA",
+        "size: M"
+      ],
+      "created_at": "2026-12-07T17:40:18+00:00",
+      "updated_at": "2026-12-09T01:50:27+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 2,
+      "additions": 13,
+      "deletions": 1,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -1,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "090764a88438e8f01016ffce22003e1368b88afd",
+      "fetched_sha": "090764a88438e8f01016ffce22003e1368b88afd",
+      "result": "pending"
+    }
+  ]
+}
