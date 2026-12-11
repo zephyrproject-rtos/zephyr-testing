@@ -1,0 +1,858 @@
+{
+  "schema": 1,
+  "created_at": "2026-12-11T18:46:17+00:00",
+  "target": "main",
+  "remote": "upstream",
+  "status": "ready",
+  "branch": "integration/main-2026-12-11",
+  "base": "678ccef700cbbb6f6a3e8a3ed448a29d4dd0723f",
+  "merge_list": {
+    "updated": "2026-12-11T18:20:36.064687+00:00",
+    "freeze_mode": false,
+    "latest_tag": "v4.5.0",
+    "review_window_biz_hours": 48,
+    "review_window_trivial_hours": 4,
+    "count": 139,
+    "source": "https://merge-list.zephyrproject.io/merge_list.json",
+    "fetched_at": "2026-12-11T18:46:13+00:00"
+  },
+  "pull_requests": [
+    {
+      "number": 120409,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/120409",
+      "title": "soc: litex: Decouple LiteX peripheral drivers from the VexRiscV family",
+      "status": "ready",
+      "author": "soburi",
+      "assignees": [
+        "maass-hamburg"
+      ],
+      "approvers": [
+        "fkokosinski",
+        "maass-hamburg"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "unbundle-litex-devices",
+        "sha": "dc64e6740a347fbbef421422bc3ec236da7bfeae",
+        "repo": "soburi/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "area: Clock Control",
+        "area: Crypto / RNG",
+        "area: Disk Access",
+        "area: Ethernet",
+        "area: GPIO",
+        "area: HWINFO",
+        "area: I2S",
+        "area: MAINTAINER File",
+        "area: PWM",
+        "area: SPI",
+        "area: Timer",
+        "area: Watchdog",
+        "platform: LiteX",
+        "size: L"
+      ],
+      "created_at": "2026-09-26T08:42:51+00:00",
+      "updated_at": "2026-12-11T14:47:31+00:00",
+      "draft": false,
+      "commits": 4,
+      "changed_files": 15,
+      "additions": 288,
+      "deletions": 157,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -172,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "dc64e6740a347fbbef421422bc3ec236da7bfeae",
+      "fetched_sha": "dc64e6740a347fbbef421422bc3ec236da7bfeae",
+      "result": "pending"
+    },
+    {
+      "number": 122713,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/122713",
+      "title": "boards: nxp: mimxrt2660_evk: enable FlexCAN1",
+      "status": "ready",
+      "author": "lucien-nxp",
+      "assignees": [
+        "butok",
+        "henrikbrixandersen",
+        "iuliana-prodan",
+        "zejiang0jason"
+      ],
+      "approvers": [
+        "hakehuang",
+        "henrikbrixandersen",
+        "william-tang914"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "rt2660/flexcan",
+        "sha": "b5c3a4e3fc768ade776758012956d5d2151783e8",
+        "repo": "nxp-upstream/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "area: CAN",
+        "area: Devicetree Binding",
+        "platform: NXP",
+        "platform: NXP MCU",
+        "size: L"
+      ],
+      "created_at": "2026-10-19T17:08:08+00:00",
+      "updated_at": "2026-12-11T10:47:06+00:00",
+      "draft": false,
+      "commits": 3,
+      "changed_files": 8,
+      "additions": 61,
+      "deletions": 16,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -584,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "b5c3a4e3fc768ade776758012956d5d2151783e8",
+      "fetched_sha": "b5c3a4e3fc768ade776758012956d5d2151783e8",
+      "result": "pending"
+    },
+    {
+      "number": 123794,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/123794",
+      "title": "posix: clock_selection: fix return codes and errno compliance",
+      "status": "ready",
+      "author": "harshitnub077",
+      "assignees": [
+        "cfriedt"
+      ],
+      "approvers": [
+        "cfriedt",
+        "kartben"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "fix-123769-posix-clock-selection-errno",
+        "sha": "95f975a96487e8cc5bfff51c9b6d794b0385a8b2",
+        "repo": "harshitnub077/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "ai-review",
+        "area: POSIX",
+        "area: Tests",
+        "size: L"
+      ],
+      "created_at": "2026-10-28T12:28:11+00:00",
+      "updated_at": "2026-12-11T14:19:29+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 3,
+      "additions": 85,
+      "deletions": 19,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -725,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "95f975a96487e8cc5bfff51c9b6d794b0385a8b2",
+      "fetched_sha": "95f975a96487e8cc5bfff51c9b6d794b0385a8b2",
+      "result": "pending"
+    },
+    {
+      "number": 124847,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/124847",
+      "title": "boards: adi: add support for eval_adema_apph5 board",
+      "status": "ready",
+      "author": "anuj-arora-pub",
+      "assignees": [
+        "MaureenHelm"
+      ],
+      "approvers": [
+        "MaureenHelm",
+        "kartben"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "eval-adema-apph5-board-support",
+        "sha": "5f8a0540c09dfa6d1cec26a9c766f0018a822efc",
+        "repo": "anuj-arora-pub/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "platform: ADI",
+        "size: L"
+      ],
+      "created_at": "2026-11-06T06:11:48+00:00",
+      "updated_at": "2026-12-11T14:23:51+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 10,
+      "additions": 321,
+      "deletions": 0,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -564,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "5f8a0540c09dfa6d1cec26a9c766f0018a822efc",
+      "fetched_sha": "5f8a0540c09dfa6d1cec26a9c766f0018a822efc",
+      "result": "pending"
+    },
+    {
+      "number": 125643,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/125643",
+      "title": "net: lib: snmp: add an SNMPv1 and SNMPv2c agent",
+      "status": "ready",
+      "author": "tpambor",
+      "assignees": [
+        "jukkar",
+        "rlubos"
+      ],
+      "approvers": [
+        "jukkar",
+        "rlubos"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "snmp-agent",
+        "sha": "d28c8d47bd248c9b381b7985cb2b8f711f97268a",
+        "repo": "tpambor/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "AI-assisted",
+        "Release",
+        "area: Build System",
+        "area: MAINTAINER File",
+        "area: Networking",
+        "area: Samples",
+        "area: Sockets",
+        "area: Tests",
+        "size: XL"
+      ],
+      "created_at": "2026-11-12T13:52:18+00:00",
+      "updated_at": "2026-12-11T11:41:01+00:00",
+      "draft": false,
+      "commits": 12,
+      "changed_files": 51,
+      "additions": 11166,
+      "deletions": 0,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -3,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "d28c8d47bd248c9b381b7985cb2b8f711f97268a",
+      "fetched_sha": "d28c8d47bd248c9b381b7985cb2b8f711f97268a",
+      "result": "pending"
+    },
+    {
+      "number": 125684,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/125684",
+      "title": "Sensor light polling read decode",
+      "status": "ready",
+      "author": "str4t0m",
+      "assignees": [
+        "MaureenHelm"
+      ],
+      "approvers": [
+        "MaureenHelm",
+        "kartben"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "sensor-light_polling-read_decode",
+        "sha": "9e1211f25d3ab83bdf3ddb10d0fd8d5b0b1799eb",
+        "repo": "str4t0m/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "ai-review",
+        "area: Samples",
+        "area: Sensors",
+        "size: L"
+      ],
+      "created_at": "2026-11-12T20:00:25+00:00",
+      "updated_at": "2026-12-11T14:24:15+00:00",
+      "draft": false,
+      "commits": 3,
+      "changed_files": 5,
+      "additions": 83,
+      "deletions": 29,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -453,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "9e1211f25d3ab83bdf3ddb10d0fd8d5b0b1799eb",
+      "fetched_sha": "9e1211f25d3ab83bdf3ddb10d0fd8d5b0b1799eb",
+      "result": "pending"
+    },
+    {
+      "number": 126571,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/126571",
+      "title": "drivers: sensor: bmi270: export feature register write, add FIFO fields, fix threshold scale",
+      "status": "ready",
+      "author": "thomasverstringe",
+      "assignees": [
+        "MaureenHelm"
+      ],
+      "approvers": [
+        "MaureenHelm",
+        "kartben"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "bmi270-chip-support",
+        "sha": "a20cc38b06616b0109b8ac2e000e7d834eb64a01",
+        "repo": "thomasverstringe/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Sensors",
+        "size: L"
+      ],
+      "created_at": "2026-11-20T15:54:43+00:00",
+      "updated_at": "2026-12-11T14:24:32+00:00",
+      "draft": false,
+      "commits": 3,
+      "changed_files": 4,
+      "additions": 47,
+      "deletions": 29,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -314,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "a20cc38b06616b0109b8ac2e000e7d834eb64a01",
+      "fetched_sha": "a20cc38b06616b0109b8ac2e000e7d834eb64a01",
+      "result": "pending"
+    },
+    {
+      "number": 127293,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127293",
+      "title": "Bluetooth: Audio: TBS client: Keep subscriptions on rediscovery",
+      "status": "ready",
+      "author": "henryzhang62",
+      "assignees": [
+        "Thalley"
+      ],
+      "approvers": [
+        "Thalley",
+        "ciascai"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "bt-125569-tbs-client-rediscover",
+        "sha": "a19140588748d61bdcecf5202deb44f1dd58f3f1",
+        "repo": "henryzhang62/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "ai-review",
+        "area: Bluetooth",
+        "area: Bluetooth Audio",
+        "area: Bluetooth Host",
+        "area: Tests",
+        "size: L"
+      ],
+      "created_at": "2026-11-27T00:42:59+00:00",
+      "updated_at": "2026-12-11T15:26:37+00:00",
+      "draft": false,
+      "commits": 4,
+      "changed_files": 4,
+      "additions": 136,
+      "deletions": 23,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -209,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "a19140588748d61bdcecf5202deb44f1dd58f3f1",
+      "fetched_sha": "a19140588748d61bdcecf5202deb44f1dd58f3f1",
+      "result": "pending"
+    },
+    {
+      "number": 127713,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127713",
+      "title": "manifest: hal_adi: Update hal_adi to skip GPIO and clock init",
+      "status": "ready",
+      "author": "dimitrije-lilic",
+      "assignees": [
+        "MaureenHelm"
+      ],
+      "approvers": [
+        "MaureenHelm",
+        "kartben"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "hal-adi-i2s-gpio-clk",
+        "sha": "a4d9c6dd4eb9fdb56b1903a635d672267dc7239e",
+        "repo": "dimitrije-lilic/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "manifest",
+        "manifest-hal_adi",
+        "platform: ADI",
+        "size: S"
+      ],
+      "created_at": "2026-11-30T19:34:12+00:00",
+      "updated_at": "2026-12-11T13:55:33+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 1,
+      "deletions": 1,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -3,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "a4d9c6dd4eb9fdb56b1903a635d672267dc7239e",
+      "fetched_sha": "a4d9c6dd4eb9fdb56b1903a635d672267dc7239e",
+      "result": "pending"
+    },
+    {
+      "number": 127778,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127778",
+      "title": "drivers: dma: stm32: enable IRQs at start and disable them at stop",
+      "status": "ready",
+      "author": "benedekkupper",
+      "assignees": [
+        "erwango",
+        "mathieuchopstm"
+      ],
+      "approvers": [
+        "erwango",
+        "mathieuchopstm"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "stm32-dma-irq-config-fixes-2",
+        "sha": "38288578af93eb4cd2ce4b617ca401e8a20428e9",
+        "repo": "benedekkupper/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "ai-review",
+        "area: DMA",
+        "area: Tests",
+        "platform: STM32",
+        "size: L"
+      ],
+      "created_at": "2026-12-01T07:27:47+00:00",
+      "updated_at": "2026-12-11T16:30:09+00:00",
+      "draft": false,
+      "commits": 5,
+      "changed_files": 6,
+      "additions": 165,
+      "deletions": 100,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -154,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "38288578af93eb4cd2ce4b617ca401e8a20428e9",
+      "fetched_sha": "38288578af93eb4cd2ce4b617ca401e8a20428e9",
+      "result": "pending"
+    },
+    {
+      "number": 127991,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127991",
+      "title": "drivers: sensor: bma4xx: reject BMA400 and document incompatibility",
+      "status": "ready",
+      "author": "lucagessi",
+      "assignees": [
+        "MaureenHelm"
+      ],
+      "approvers": [
+        "MaureenHelm",
+        "kartben"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "fix/bma4xx-bma400-incompatible",
+        "sha": "3f4dd5da4e889965e5c02804fb3f77265c097064",
+        "repo": "lucagessi/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Devicetree Binding",
+        "area: Sensors",
+        "size: M"
+      ],
+      "created_at": "2026-12-02T11:35:14+00:00",
+      "updated_at": "2026-12-11T14:25:05+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 4,
+      "additions": 23,
+      "deletions": 10,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -126,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "3f4dd5da4e889965e5c02804fb3f77265c097064",
+      "fetched_sha": "3f4dd5da4e889965e5c02804fb3f77265c097064",
+      "result": "pending"
+    },
+    {
+      "number": 128787,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128787",
+      "title": "drivers: adc: stm32: skip VREFINT calibration on PM resume",
+      "status": "ready",
+      "author": "FrancescoCiminoST",
+      "assignees": [
+        "erwango",
+        "mathieuchopstm"
+      ],
+      "approvers": [
+        "gautierg-st",
+        "mathieuchopstm",
+        "msmttchr",
+        "rgallaispou"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "adc-resume-fix",
+        "sha": "eddbd0b15b2794c65d2381f5ffc749d1908dc177",
+        "repo": "FrancescoCiminoST/zephyr_st"
+      },
+      "milestone": null,
+      "labels": [
+        "area: ADC",
+        "platform: STM32",
+        "size: M"
+      ],
+      "created_at": "2026-12-09T10:55:36+00:00",
+      "updated_at": "2026-12-11T09:43:08+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 13,
+      "deletions": 3,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -3,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "eddbd0b15b2794c65d2381f5ffc749d1908dc177",
+      "fetched_sha": "eddbd0b15b2794c65d2381f5ffc749d1908dc177",
+      "result": "pending"
+    },
+    {
+      "number": 128831,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128831",
+      "title": "boards: st: stm32mp215f_dk: fix USER2 button polarity",
+      "status": "ready",
+      "author": "mariopaja",
+      "assignees": [
+        "arnopo",
+        "erwango"
+      ],
+      "approvers": [
+        "arnopo",
+        "erwango",
+        "eszSTM",
+        "juickar"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "stm32mp215f_dk-user2-active-high",
+        "sha": "291586972fd4e00d0ee3dd47854bb29434a1e339",
+        "repo": "mariopaja/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "platform: STM32",
+        "size: XS"
+      ],
+      "created_at": "2026-12-09T14:33:01+00:00",
+      "updated_at": "2026-12-10T10:00:35+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 1,
+      "deletions": 1,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -3,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "291586972fd4e00d0ee3dd47854bb29434a1e339",
+      "fetched_sha": "291586972fd4e00d0ee3dd47854bb29434a1e339",
+      "result": "pending"
+    },
+    {
+      "number": 128847,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/128847",
+      "title": "boards: qemu: hexagon: enable PM with a suspend-to-idle state",
+      "status": "ready",
+      "author": "malto101",
+      "assignees": [
+        "androm3da"
+      ],
+      "approvers": [
+        "androm3da",
+        "dkalowsk"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "hexagon-pm-states",
+        "sha": "6cfbb4576a3647e38f0d62aefab63c81a67200a5",
+        "repo": "malto101/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "size: M"
+      ],
+      "created_at": "2026-12-09T15:29:18+00:00",
+      "updated_at": "2026-12-09T19:56:20+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 2,
+      "additions": 10,
+      "deletions": 0,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -2,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "6cfbb4576a3647e38f0d62aefab63c81a67200a5",
+      "fetched_sha": "6cfbb4576a3647e38f0d62aefab63c81a67200a5",
+      "result": "pending"
+    }
+  ]
+}
