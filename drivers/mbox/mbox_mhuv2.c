@@ -60,12 +60,6 @@ BUILD_ASSERT(CONFIG_MBOX_MHUV2_NUM_CHANS <= MHU2_CHANNEL_MAX,
 #define MHU2_SEND_INTERRUPT_ENABLED \
 	(DT_INST_FOREACH_STATUS_OKAY(MHU2_INST_SEND_INTERRUPT_ENABLED) 0)
 
-/** Transport protocol enumeration. */
-enum mhuv2_transport_protocol {
-	MHU2_PROTO_DOORBELL = 0,
-	MHU2_PROTO_SINGLE_WORD
-};
-
 /** @brief PBX (Postbox / sender) per-channel registers, 0x20 bytes each. */
 struct mhuv2_send_channel_reg {
 	volatile const uint32_t stat;
@@ -130,7 +124,6 @@ BUILD_ASSERT(sizeof(struct mhuv2_recv_channel_reg) == 0x20);
 struct mhuv2_config {
 	DEVICE_MMIO_NAMED_ROM(send);
 	DEVICE_MMIO_NAMED_ROM(recv);
-	enum mhuv2_transport_protocol transport;
 	void (*irq_config)(const struct device *dev);
 };
 
@@ -181,7 +174,7 @@ static void mhuv2_rx_isr(const struct device *dev)
 		volatile struct mhuv2_recv_channel_reg *recv_ch = &recv->channel[ch];
 		uint32_t stat = recv_ch->stat_pend;
 
-		if (DEV_CFG(dev)->transport == MHU2_PROTO_DOORBELL) {
+		if (IS_ENABLED(CONFIG_MBOX_MHUV2_PROTO_DOORBELL)) {
 			while (stat != 0) {
 				uint32_t slot = u32_count_trailing_zeros(stat);
 				uint32_t flat_id = ch * MHU2_SLOTS_PER_CHANNEL + slot;
@@ -244,7 +237,7 @@ static uint32_t mhuv2_max_channels_get(const struct device *dev)
 {
 	struct mhuv2_data *data = dev->data;
 
-	return DEV_CFG(dev)->transport == MHU2_PROTO_DOORBELL ?
+	return IS_ENABLED(CONFIG_MBOX_MHUV2_PROTO_DOORBELL) ?
 		data->num_doorbells : data->num_channels;
 }
 
@@ -282,7 +275,7 @@ static int mhuv2_send(const struct device *dev, mbox_channel_id_t channel_id,
 		return -EINVAL;
 	}
 
-	if (DEV_CFG(dev)->transport == MHU2_PROTO_DOORBELL) {
+	if (IS_ENABLED(CONFIG_MBOX_MHUV2_PROTO_DOORBELL)) {
 		ch = mhuv2_channel_of(channel_id);
 		stat_mask = BIT(mhuv2_slot_of(channel_id));
 	} else {
@@ -290,11 +283,11 @@ static int mhuv2_send(const struct device *dev, mbox_channel_id_t channel_id,
 		stat_mask = GENMASK(31, 0);
 	}
 
-	if ((DEV_CFG(dev)->transport == MHU2_PROTO_DOORBELL) && (msg != NULL)) {
+	if (IS_ENABLED(CONFIG_MBOX_MHUV2_PROTO_DOORBELL) && msg != NULL) {
 		return -EMSGSIZE;
 	}
-	if ((DEV_CFG(dev)->transport == MHU2_PROTO_SINGLE_WORD) && (msg != NULL) &&
-	    (msg->size > sizeof(uint32_t))) {
+	if (IS_ENABLED(CONFIG_MBOX_MHUV2_PROTO_SINGLE_WORD) && msg != NULL &&
+	    msg->size > sizeof(uint32_t)) {
 		return -EMSGSIZE;
 	}
 
@@ -318,7 +311,7 @@ static int mhuv2_send(const struct device *dev, mbox_channel_id_t channel_id,
 		goto out;
 	}
 
-	if ((DEV_CFG(dev)->transport == MHU2_PROTO_SINGLE_WORD) && (msg != NULL)) {
+	if (IS_ENABLED(CONFIG_MBOX_MHUV2_PROTO_SINGLE_WORD) && msg != NULL) {
 		send->channel[ch].stat_set = *(uint32_t *)msg->data;
 		/* Wait for host to ACK the message by clearing the corresponding STAT reg */
 		if (k_can_yield() && MHU2_SEND_INTERRUPT_ENABLED) {
@@ -401,7 +394,7 @@ static int mhuv2_set_enabled(const struct device *dev,
 	uint32_t ch;
 	uint32_t stat_mask;
 
-	if (DEV_CFG(dev)->transport == MHU2_PROTO_DOORBELL) {
+	if (IS_ENABLED(CONFIG_MBOX_MHUV2_PROTO_DOORBELL)) {
 		ch = mhuv2_channel_of(channel_id);
 		stat_mask = BIT(mhuv2_slot_of(channel_id));
 	} else {
@@ -440,7 +433,7 @@ static int mhuv2_mtu_get(const struct device *dev)
 {
 	ARG_UNUSED(dev);
 
-	return DEV_CFG(dev)->transport == MHU2_PROTO_DOORBELL ? 0 : 4;
+	return IS_ENABLED(CONFIG_MBOX_MHUV2_PROTO_DOORBELL) ? 0 : 4;
 }
 
 /**
@@ -480,7 +473,7 @@ static int mhuv2_init(const struct device *dev)
 	}
 
 	data->num_channels = num_channels;
-	if (DEV_CFG(dev)->transport == MHU2_PROTO_DOORBELL) {
+	if (IS_ENABLED(CONFIG_MBOX_MHUV2_PROTO_DOORBELL)) {
 		data->num_doorbells = num_channels * MHU2_SLOTS_PER_CHANNEL;
 	}
 
@@ -501,11 +494,11 @@ static int mhuv2_init(const struct device *dev)
 
 	DEV_CFG(dev)->irq_config(dev);
 
-	if (DEV_CFG(dev)->transport == MHU2_PROTO_DOORBELL) {
+	if (IS_ENABLED(CONFIG_MBOX_MHUV2_PROTO_DOORBELL)) {
 		LOG_DBG("Number of doorbells: %u", data->num_doorbells);
 	}
-	LOG_DBG("MHUv2 initialized: %u hw channels, %s transport protocol", num_channels,
-		DEV_CFG(dev)->transport == MHU2_PROTO_DOORBELL ? "doorbell" : "single-word");
+	LOG_DBG("MHUv2 initialized: %u hw channels",
+		num_channels);
 
 	return 0;
 }
@@ -557,7 +550,6 @@ static void mhuv2_irq_config_##n(const struct device *dev)			\
 static const struct mhuv2_config mhuv2_cfg_##n = {				\
 	DEVICE_MMIO_NAMED_ROM_INIT_BY_NAME(send, DT_DRV_INST(n)),		\
 	DEVICE_MMIO_NAMED_ROM_INIT_BY_NAME(recv, DT_DRV_INST(n)),		\
-	.transport = DT_INST_ENUM_IDX(n, transport_protocol),		\
 	.irq_config = mhuv2_irq_config_##n,					\
 };										\
 										\
