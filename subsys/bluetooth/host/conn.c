@@ -46,11 +46,11 @@
 #include "att_internal.h"
 #include "buf_view.h"
 #include "classic/conn_br_internal.h"
-#include "classic/sco_internal.h"
 #include "classic/ssp.h"
 #include "common/assert.h"
 #include "common/bt_str.h"
 #include "conn_internal.h"
+#include "classic/sco_internal.h"
 #include "direction_internal.h"
 #include "gatt_gap_svc_validate.h"
 #include "hci_core.h"
@@ -316,6 +316,15 @@ int bt_conn_iso_init(void)
 struct k_sem *bt_conn_get_pkts(struct bt_conn *conn)
 {
 #if defined(CONFIG_BT_CLASSIC)
+#if defined(CONFIG_BT_VOICE_OVER_HCI)
+	if (bt_conn_is_sco(conn)) {
+		if (bt_dev.br.sco_mtu != 0) {
+			return &bt_dev.br.sco_pkts;
+		}
+		return NULL;
+	}
+#endif /* CONFIG_BT_VOICE_OVER_HCI */
+
 	if (bt_conn_is_br(conn) || !bt_dev.le.acl_mtu) {
 		return &bt_dev.br.pkts;
 	}
@@ -377,7 +386,56 @@ static void tx_free(struct bt_conn_tx *tx)
 	k_fifo_put(&free_tx, tx);
 }
 
+/* The caller holds conn->tx_lock to serialize with disconnect cleanup. */
+static sys_snode_t *tx_pending_take(struct bt_conn *conn, struct bt_conn_tx *tx)
+{
+	sys_snode_t *node;
+
+	if (tx == NULL) {
+		node = sys_slist_get(&conn->tx_pending);
+	} else {
+		node = sys_slist_find_and_remove(&conn->tx_pending, &tx->node) ? &tx->node : NULL;
+	}
+
+	if (node != NULL) {
+		__ASSERT_NO_MSG(atomic_get(&conn->in_ll));
+		atomic_dec(&conn->in_ll);
+	}
+
+	return node;
+}
+
 #if defined(CONFIG_BT_CONN_TX)
+static bool tx_complete_one(struct bt_conn *conn, struct bt_conn_tx *tx)
+{
+	k_spinlock_key_t key = k_spin_lock(&conn->tx_lock);
+	sys_snode_t *node = tx_pending_take(conn, tx);
+
+	if (node != NULL) {
+		sys_slist_append(&conn->tx_complete, node);
+	}
+	k_spin_unlock(&conn->tx_lock, key);
+
+	if (node == NULL) {
+		return false;
+	}
+
+	k_sem_give(bt_conn_get_pkts(conn));
+	bt_conn_tx_notify(conn, false);
+	return true;
+}
+
+void bt_conn_tx_complete(struct bt_conn *conn, uint16_t count)
+{
+	while (count--) {
+		if (!tx_complete_one(conn, NULL)) {
+			LOG_ERR("packets count mismatch");
+			__ASSERT_NO_MSG(0);
+			break;
+		}
+	}
+}
+
 static struct k_work_q *tx_notify_workqueue_get(void)
 {
 #if defined(CONFIG_BT_CONN_TX_NOTIFY_WQ)
@@ -396,17 +454,17 @@ static void tx_notify_process(struct bt_conn *conn)
 
 	while (1) {
 		struct bt_conn_tx *tx = NULL;
-		unsigned int key;
+		k_spinlock_key_t key;
 		bt_conn_tx_cb_t cb;
 		void *user_data;
 
-		key = irq_lock();
+		key = k_spin_lock(&conn->tx_lock);
 		if (!sys_slist_is_empty(&conn->tx_complete)) {
 			const sys_snode_t *node = sys_slist_get_not_empty(&conn->tx_complete);
 
 			tx = CONTAINER_OF(node, struct bt_conn_tx, node);
 		}
-		irq_unlock(key);
+		k_spin_unlock(&conn->tx_lock, key);
 
 		if (!tx) {
 			return;
@@ -624,6 +682,9 @@ void bt_conn_recv(struct bt_conn *conn, struct net_buf *buf, uint8_t flags)
 	if (IS_ENABLED(CONFIG_BT_ISO_RX) && bt_conn_is_iso(conn)) {
 		bt_iso_recv(conn, buf, flags);
 		return;
+	} else if (IS_ENABLED(CONFIG_BT_VOICE_OVER_HCI) && bt_conn_is_sco(conn)) {
+		bt_sco_recv(conn, buf, flags);
+		return;
 	} else if (IS_ENABLED(CONFIG_BT_CONN)) {
 		bt_acl_recv(conn, buf, flags);
 	} else {
@@ -741,9 +802,40 @@ static int send_iso(struct bt_conn *conn, struct net_buf *buf, uint8_t flags)
 	return bt_send(buf);
 }
 
+static int send_sco(struct bt_conn *conn, struct net_buf *buf, uint8_t flags)
+{
+#if defined(CONFIG_BT_VOICE_OVER_HCI)
+	struct bt_hci_sco_hdr *hdr;
+
+	switch (flags) {
+	case FRAG_SINGLE:
+		break;
+	default:
+		LOG_ERR("Partial packet is unsupported");
+		return -EINVAL;
+	}
+
+	hdr = net_buf_push(buf, sizeof(*hdr));
+	hdr->handle = sys_cpu_to_le16(bt_sco_handle_pack(conn->handle, 0));
+	hdr->len = buf->len - sizeof(*hdr);
+
+	net_buf_push_u8(buf, BT_HCI_H4_SCO);
+
+	return bt_send(buf);
+#else
+	return -ENOTSUP;
+#endif /* CONFIG_BT_VOICE_OVER_HCI */
+}
+
 static inline uint16_t conn_mtu(struct bt_conn *conn)
 {
 #if defined(CONFIG_BT_CLASSIC)
+#if defined(CONFIG_BT_VOICE_OVER_HCI)
+	if (bt_conn_is_sco(conn)) {
+		return bt_dev.br.sco_mtu;
+	}
+#endif /* CONFIG_BT_VOICE_OVER_HCI */
+
 	if (bt_conn_is_br(conn) || (!bt_conn_is_iso(conn) && !bt_dev.le.acl_mtu)) {
 		return bt_dev.br.mtu;
 	}
@@ -765,6 +857,11 @@ static bool is_iso_tx_conn(struct bt_conn *conn)
 	return IS_ENABLED(CONFIG_BT_ISO_TX) && bt_conn_is_iso(conn);
 }
 
+static bool is_sco_conn(struct bt_conn *conn)
+{
+	return IS_ENABLED(CONFIG_BT_VOICE_OVER_HCI) && bt_conn_is_sco(conn);
+}
+
 static bool is_acl_conn(struct bt_conn *conn)
 {
 	return bt_conn_is_le(conn) || bt_conn_is_br(conn);
@@ -784,6 +881,8 @@ static int send_buf(struct bt_conn *conn, struct net_buf *buf,
 {
 	struct net_buf *frag = NULL;
 	struct bt_conn_tx *tx = NULL;
+	k_spinlock_key_t key;
+	bool pending;
 	uint8_t flags;
 	int err;
 
@@ -875,25 +974,37 @@ static int send_buf(struct bt_conn *conn, struct net_buf *buf,
 	 * event and our handler will be confused that there is no corresponding
 	 * callback node in the `tx_pending` list.
 	 */
+	key = k_spin_lock(&conn->tx_lock);
 	atomic_inc(&conn->in_ll);
 	sys_slist_append(&conn->tx_pending, &tx->node);
+	k_spin_unlock(&conn->tx_lock, key);
 
 	if (is_iso_tx_conn(conn)) {
 		err = send_iso(conn, frag, flags);
 	} else if (is_acl_conn(conn)) {
 		err = send_acl(conn, frag, flags);
+	} else if (IS_ENABLED(CONFIG_BT_VOICE_OVER_HCI) && is_sco_conn(conn)) {
+		err = send_sco(conn, frag, flags);
 	} else {
 		err = -EINVAL; /* asserts may be disabled */
 		__ASSERT(false, "Invalid connection type %u", conn->type);
 	}
 
 	if (!err) {
+#if defined(CONFIG_BT_VOICE_OVER_HCI)
+		if (is_sco_conn(conn) && !bt_dev.br.sco_h2c_fc_enabled) {
+			/* No NoCP event is expected. A priority disconnect may have
+			 * already reclaimed this TX context while the driver was sending.
+			 */
+			(void)tx_complete_one(conn, tx);
+		}
+#endif /* CONFIG_BT_VOICE_OVER_HCI */
 		return 0;
 	}
 
-	/* Remove buf from pending list */
-	atomic_dec(&conn->in_ll);
-	(void)sys_slist_find_and_remove(&conn->tx_pending, &tx->node);
+	key = k_spin_lock(&conn->tx_lock);
+	pending = tx_pending_take(conn, tx) != NULL;
+	k_spin_unlock(&conn->tx_lock, key);
 
 	LOG_ERR("Unable to send to driver (err %d)", err);
 
@@ -907,8 +1018,10 @@ static int send_buf(struct bt_conn *conn, struct net_buf *buf,
 	 * be reachable. Make sure that we don't try to use the
 	 * destroyed context later.
 	 */
-	conn_tx_destroy(conn, tx);
-	k_sem_give(bt_conn_get_pkts(conn));
+	if (pending) {
+		conn_tx_destroy(conn, tx);
+		k_sem_give(bt_conn_get_pkts(conn));
+	}
 
 	/* Merge HCI driver errors */
 	return -EIO;
@@ -1499,8 +1612,11 @@ static void process_unack_tx(struct bt_conn *conn)
 	while (1) {
 		struct bt_conn_tx *tx;
 		sys_snode_t *node;
+		k_spinlock_key_t key;
 
-		node = sys_slist_get(&conn->tx_pending);
+		key = k_spin_lock(&conn->tx_lock);
+		node = tx_pending_take(conn, NULL);
+		k_spin_unlock(&conn->tx_lock, key);
 
 		if (!node) {
 			bt_tx_irq_raise();
@@ -1511,7 +1627,6 @@ static void process_unack_tx(struct bt_conn *conn)
 
 		conn_tx_destroy(conn, tx);
 		k_sem_give(bt_conn_get_pkts(conn));
-		atomic_dec(&conn->in_ll);
 	}
 }
 
@@ -3023,19 +3138,33 @@ static void deferred_work(struct k_work *work)
 			struct bt_sco_chan *chan = sco->sco.chan;
 
 			if (chan != NULL) {
-				bt_sco_chan_set_state(chan,
-						      BT_SCO_STATE_DISCONNECTING);
+				bt_sco_chan_set_state(chan, BT_SCO_STATE_DISCONNECTING);
 			}
 
-			bt_sco_cleanup_acl(sco);
-
-			/* Without a handle no Disconnection Complete event
-			 * can take it down, and without the ACL connection no
-			 * Synchronous Connection Complete event can find it.
-			 */
-			if (sco->state == BT_CONN_INITIATING) {
+			if (sco->state == BT_CONN_CONNECTED ||
+			    sco->state == BT_CONN_DISCONNECTING ||
+			    sco->state == BT_CONN_INITIATING) {
+				/* Inherit the ACL disconnect reason if the SCO disconnect complete
+				 * event is not notified.
+				 */
 				sco->err = conn->err;
+			}
+
+			if (sco->state == BT_CONN_CONNECTED ||
+			    sco->state == BT_CONN_DISCONNECTING) {
+				bt_conn_set_state(sco, BT_CONN_DISCONNECT_COMPLETE);
+			}
+
+			/* Finish SCO teardown when its ACL goes down. An SCO still being set up
+			 * has no handle, so no Disconnection Complete event can tear it down.
+			 */
+			if (sco->state != BT_CONN_DISCONNECTED) {
 				bt_conn_set_state(sco, BT_CONN_DISCONNECTED);
+			} else {
+				bt_sco_cleanup_acl(sco);
+				if (chan != NULL) {
+					bt_sco_chan_set_state(chan, BT_SCO_STATE_DISCONNECTED);
+				}
 			}
 
 			bt_conn_unref(sco);
@@ -3136,6 +3265,15 @@ static struct bt_conn *sco_conn_new(void)
 	return bt_conn_new(sco_conns, ARRAY_SIZE(sco_conns));
 }
 
+struct bt_conn *bt_conn_lookup_index_sco(uint8_t index)
+{
+	if (index >= ARRAY_SIZE(sco_conns)) {
+		return NULL;
+	}
+
+	return bt_conn_ref(&sco_conns[index]);
+}
+
 struct bt_conn *bt_conn_lookup_addr_sco(const bt_addr_t *peer)
 {
 	struct bt_conn *acl = bt_conn_lookup_addr_br(peer);
@@ -3210,6 +3348,13 @@ struct bt_conn *bt_conn_add_sco(const bt_addr_t *peer, int link_type)
 
 	bt_addr_copy(&sco_conn->sco.dst, peer);
 	sco_conn->type = BT_CONN_TYPE_SCO;
+
+#if defined(CONFIG_BT_VOICE_OVER_HCI)
+	sco_conn->tx_data_pull = sco_data_pull;
+	sco_conn->get_and_clear_cb = sco_get_and_clear_cb;
+	sco_conn->has_data = sco_has_data;
+	k_fifo_init(&sco_conn->sco.tx_queue);
+#endif /* CONFIG_BT_VOICE_OVER_HCI */
 
 	if (link_type == BT_HCI_SCO) {
 		if (BT_FEAT_LMP_ESCO_CAPABLE(bt_dev.features)) {
@@ -4000,6 +4145,8 @@ int bt_conn_get_info(const struct bt_conn *conn, struct bt_conn_info *info)
 	case BT_CONN_TYPE_SCO:
 		info->sco.air_mode = conn->sco.air_mode;
 		info->sco.link_type = conn->sco.link_type;
+		info->sco.mtu = bt_dev.br.sco_mtu;
+		info->sco.interval = conn->sco.interval;
 		return 0;
 #endif
 #if defined(CONFIG_BT_ISO)
