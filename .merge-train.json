@@ -1,0 +1,1260 @@
+{
+  "schema": 1,
+  "created_at": "2026-12-28T19:17:36+00:00",
+  "target": "main",
+  "remote": "upstream",
+  "status": "ready",
+  "branch": "integration/main-2026-12-28",
+  "base": "475e36234317f55d8366e2942d2480e5bebf1ac1",
+  "merge_list": {
+    "updated": "2026-12-28T18:47:45.179685+00:00",
+    "freeze_mode": false,
+    "latest_tag": "v4.5.0",
+    "review_window_biz_hours": 48,
+    "review_window_trivial_hours": 4,
+    "count": 176,
+    "source": "https://merge-list.zephyrproject.io/merge_list.json",
+    "fetched_at": "2026-12-28T19:17:31+00:00"
+  },
+  "pull_requests": [
+    {
+      "number": 101531,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/101531",
+      "title": "Add support for Xilinx CANFD controller",
+      "status": "ready",
+      "author": "Harini-T",
+      "assignees": [
+        "henrikbrixandersen"
+      ],
+      "approvers": [
+        "henrikbrixandersen",
+        "kedareswararao"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "xilinx_canfd",
+        "sha": "9376a6d4dd8ba6a9362cd22a63de39fd56d4b9bb",
+        "repo": "Harini-T/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Boards/SoCs",
+        "area: CAN",
+        "area: Devicetree Binding",
+        "area: Tests",
+        "platform: Xilinx",
+        "size: XL"
+      ],
+      "created_at": "2025-12-26T11:51:13+00:00",
+      "updated_at": "2026-12-28T08:25:08+00:00",
+      "draft": false,
+      "commits": 5,
+      "changed_files": 9,
+      "additions": 1521,
+      "deletions": 0,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -6222,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "9376a6d4dd8ba6a9362cd22a63de39fd56d4b9bb",
+      "fetched_sha": "9376a6d4dd8ba6a9362cd22a63de39fd56d4b9bb",
+      "result": "pending"
+    },
+    {
+      "number": 122299,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/122299",
+      "title": "Bluetooth: HIDS: add HID Service shell commands",
+      "status": "ready",
+      "author": "chengkai15",
+      "assignees": [
+        "jhedberg"
+      ],
+      "approvers": [
+        "jhedberg",
+        "zhongzhijie1"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "hids_shell",
+        "sha": "cb6544e0f26667df610cac0e044ca44cc0046f33",
+        "repo": "chengkai15/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "Release",
+        "area: Bluetooth",
+        "area: Bluetooth Host",
+        "area: Tests",
+        "platform: nRF BSIM",
+        "size: XL"
+      ],
+      "created_at": "2026-10-15T06:54:27+00:00",
+      "updated_at": "2026-12-28T09:35:00+00:00",
+      "draft": false,
+      "commits": 2,
+      "changed_files": 12,
+      "additions": 912,
+      "deletions": 2,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -200,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "cb6544e0f26667df610cac0e044ca44cc0046f33",
+      "fetched_sha": "cb6544e0f26667df610cac0e044ca44cc0046f33",
+      "result": "pending"
+    },
+    {
+      "number": 123343,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/123343",
+      "title": "samples: Bluetooth: hci_uart_3wire: Fix the 3-Wire UART transport",
+      "status": "ready",
+      "author": "jhedberg",
+      "assignees": [
+        "cvinayak",
+        "jhedberg"
+      ],
+      "approvers": [
+        "Thalley",
+        "cvinayak"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "bt-h5-sample-rx-fixes",
+        "sha": "baa536e63a4bb2efeab4d13eeae5f1c873e7d91d",
+        "repo": "jhedberg/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "ai-review",
+        "area: Bluetooth",
+        "area: Bluetooth Controller",
+        "area: Bluetooth HCI",
+        "area: Bluetooth Host",
+        "area: Samples",
+        "area: Tests",
+        "size: L"
+      ],
+      "created_at": "2026-10-23T21:32:13+00:00",
+      "updated_at": "2026-12-28T12:18:26+00:00",
+      "draft": false,
+      "commits": 20,
+      "changed_files": 1,
+      "additions": 278,
+      "deletions": 49,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -876,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "baa536e63a4bb2efeab4d13eeae5f1c873e7d91d",
+      "fetched_sha": "baa536e63a4bb2efeab4d13eeae5f1c873e7d91d",
+      "result": "pending"
+    },
+    {
+      "number": 124172,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/124172",
+      "title": "drivers: sensor: st: lis2du12: add support for mis2du12",
+      "status": "ready",
+      "author": "Milan-DotcomIoT",
+      "assignees": [
+        "avisconti"
+      ],
+      "approvers": [
+        "avisconti",
+        "sylvioalves",
+        "teburd"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "add_st_mis2du12_upstream",
+        "sha": "236383ec93472e8f17beb901e1fc5e891964a712",
+        "repo": "Milan-DotcomIoT/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "ai-review",
+        "area: Devicetree Binding",
+        "area: Sensors",
+        "area: Tests",
+        "size: XL"
+      ],
+      "created_at": "2026-10-31T10:18:32+00:00",
+      "updated_at": "2026-12-28T09:06:26+00:00",
+      "draft": false,
+      "commits": 2,
+      "changed_files": 15,
+      "additions": 722,
+      "deletions": 209,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -931,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "236383ec93472e8f17beb901e1fc5e891964a712",
+      "fetched_sha": "236383ec93472e8f17beb901e1fc5e891964a712",
+      "result": "pending"
+    },
+    {
+      "number": 124377,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/124377",
+      "title": "Bluetooth: GATT: Fix the handback of subscribe params",
+      "status": "ready",
+      "author": "jhedberg",
+      "assignees": [
+        "jhedberg"
+      ],
+      "approvers": [
+        "Thalley",
+        "ciascai"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "bt-gatt-unsubscribe-fail",
+        "sha": "d9b755a871eb31beb7bf2d5590a3b14c5a44f0c6",
+        "repo": "jhedberg/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "ai-review",
+        "area: Bluetooth",
+        "area: Bluetooth Host",
+        "area: Bluetooth Qualification",
+        "area: Tests",
+        "size: L"
+      ],
+      "created_at": "2026-11-03T00:19:24+00:00",
+      "updated_at": "2026-12-28T12:29:08+00:00",
+      "draft": false,
+      "commits": 9,
+      "changed_files": 4,
+      "additions": 356,
+      "deletions": 98,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -896,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": false,
+      "ci_age_days": 34,
+      "frozen": false,
+      "head_sha": "d9b755a871eb31beb7bf2d5590a3b14c5a44f0c6",
+      "fetched_sha": "d9b755a871eb31beb7bf2d5590a3b14c5a44f0c6",
+      "result": "pending"
+    },
+    {
+      "number": 124532,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/124532",
+      "title": "boards: rakwireless: split rak11160 into rak11161 and rak11162",
+      "status": "ready",
+      "author": "juanjin-dev",
+      "assignees": [
+        "kartben"
+      ],
+      "approvers": [
+        "flwb-li",
+        "kartben"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "boards-rakwireless-rak11161-rak11162",
+        "sha": "eb7d86180c0131369800cc4840e694df5deb79d6",
+        "repo": "juanjin-dev/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "Release",
+        "ai-review",
+        "area: Boards/SoCs",
+        "area: Documentation Infrastructure",
+        "platform: RAKwireless",
+        "size: XL"
+      ],
+      "created_at": "2026-11-04T05:51:58+00:00",
+      "updated_at": "2026-12-28T11:15:18+00:00",
+      "draft": false,
+      "commits": 7,
+      "changed_files": 27,
+      "additions": 825,
+      "deletions": 173,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -876,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "eb7d86180c0131369800cc4840e694df5deb79d6",
+      "fetched_sha": "eb7d86180c0131369800cc4840e694df5deb79d6",
+      "result": "pending"
+    },
+    {
+      "number": 126076,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/126076",
+      "title": "Bluetooth: GATT: Continue broadcasts after a subscriber send fails",
+      "status": "ready",
+      "author": "StitchLilo626",
+      "assignees": [
+        "jhedberg"
+      ],
+      "approvers": [
+        "ciascai",
+        "jhedberg"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "fix/gatt-broadcast-125938",
+        "sha": "a41747a1d1a9e584630c5d175c59fdf34819799e",
+        "repo": "StitchLilo626/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "Release",
+        "ai-review",
+        "area: Bluetooth",
+        "area: Bluetooth Audio",
+        "area: Bluetooth Host",
+        "area: Tests",
+        "platform: nRF BSIM",
+        "size: XL"
+      ],
+      "created_at": "2026-11-17T08:56:34+00:00",
+      "updated_at": "2026-12-28T08:51:49+00:00",
+      "draft": false,
+      "commits": 6,
+      "changed_files": 15,
+      "additions": 785,
+      "deletions": 101,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -657,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "a41747a1d1a9e584630c5d175c59fdf34819799e",
+      "fetched_sha": "a41747a1d1a9e584630c5d175c59fdf34819799e",
+      "result": "pending"
+    },
+    {
+      "number": 127871,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/127871",
+      "title": "drivers: flash: add Heimann HTPA calibration flash",
+      "status": "ready",
+      "author": "tswaehn",
+      "assignees": [
+        "de-nordic"
+      ],
+      "approvers": [
+        "Albort12138",
+        "de-nordic"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "heimann/htpa-calib-flash",
+        "sha": "db1431bbc7c0446d252d279b828a98857d8ce2bd",
+        "repo": "sensry-de/zephyr"
+      },
+      "milestone": "v4.6.0",
+      "labels": [
+        "area: Devicetree Binding",
+        "area: Flash",
+        "size: L"
+      ],
+      "created_at": "2026-12-01T16:22:33+00:00",
+      "updated_at": "2026-12-28T10:10:12+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 5,
+      "additions": 323,
+      "deletions": 0,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -409,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "db1431bbc7c0446d252d279b828a98857d8ce2bd",
+      "fetched_sha": "db1431bbc7c0446d252d279b828a98857d8ce2bd",
+      "result": "pending"
+    },
+    {
+      "number": 129402,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129402",
+      "title": "Bluetooth: Controller: Add privacy to the BabbleSim LLL",
+      "status": "ready",
+      "author": "jhedberg",
+      "assignees": [
+        "cvinayak"
+      ],
+      "approvers": [
+        "aescolar",
+        "cvinayak"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "bsim-lll-priv",
+        "sha": "cdfe638c99c47d433bfdf8f272b44f56faee4a2a",
+        "repo": "jhedberg/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "ai-review",
+        "area: Bluetooth",
+        "area: Bluetooth Controller",
+        "area: Bluetooth Host",
+        "area: Tests",
+        "platform: nRF BSIM",
+        "size: L"
+      ],
+      "created_at": "2026-12-14T07:56:15+00:00",
+      "updated_at": "2026-12-28T12:12:01+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 5,
+      "additions": 191,
+      "deletions": 38,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -195,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "cdfe638c99c47d433bfdf8f272b44f56faee4a2a",
+      "fetched_sha": "cdfe638c99c47d433bfdf8f272b44f56faee4a2a",
+      "result": "pending"
+    },
+    {
+      "number": 129547,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129547",
+      "title": "drivers: auxdisplay: remove '&' when assigning init function",
+      "status": "ready",
+      "author": "ndrs-pst",
+      "assignees": [
+        "thedjnK"
+      ],
+      "approvers": [
+        "butok",
+        "thedjnK"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "pr_auxdisplay_init_no_ref_2026-12-15",
+        "sha": "b21dd3bc10c40efbded518039072c2dc1921979a",
+        "repo": "DDC-NDRS/zephyr_rtos"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Aux display",
+        "platform: NXP",
+        "size: M"
+      ],
+      "created_at": "2026-12-15T07:47:21+00:00",
+      "updated_at": "2026-12-27T15:14:56+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 6,
+      "additions": 6,
+      "deletions": 6,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -178,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "b21dd3bc10c40efbded518039072c2dc1921979a",
+      "fetched_sha": "b21dd3bc10c40efbded518039072c2dc1921979a",
+      "result": "pending"
+    },
+    {
+      "number": 130366,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130366",
+      "title": "sd: sdio: support fixed 1.8V signalling and host/card OCR intersection",
+      "status": "ready",
+      "author": "timKnodel",
+      "assignees": [
+        "danieldegrasse"
+      ],
+      "approvers": [
+        "danieldegrasse",
+        "hongquan-prog"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "upstream/w1-07b-sdio-1v8-ocr-caps",
+        "sha": "45e72e2113db4e3ebe50dd58eb2f44c87235867d",
+        "repo": "timKnodel/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "ai-review",
+        "area: Disk Access",
+        "area: Tests",
+        "size: L"
+      ],
+      "created_at": "2026-12-21T17:22:06+00:00",
+      "updated_at": "2026-12-28T16:35:59+00:00",
+      "draft": false,
+      "commits": 2,
+      "changed_files": 2,
+      "additions": 62,
+      "deletions": 20,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -73,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "45e72e2113db4e3ebe50dd58eb2f44c87235867d",
+      "fetched_sha": "45e72e2113db4e3ebe50dd58eb2f44c87235867d",
+      "result": "pending"
+    },
+    {
+      "number": 130379,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130379",
+      "title": "Bluetooth: Fix stack overflow on an encrypted BIG with the split link layer",
+      "status": "ready",
+      "author": "jhedberg",
+      "assignees": [
+        "jhedberg"
+      ],
+      "approvers": [
+        "Thalley",
+        "ciascai",
+        "cvinayak"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "bt-hci-tx-stack-ctlr-iso-enc",
+        "sha": "38f7ccb5fd5538ab0e445c7c1b74c37bfd0a324d",
+        "repo": "jhedberg/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "ai-review",
+        "area: Bluetooth",
+        "area: Bluetooth Host",
+        "size: S"
+      ],
+      "created_at": "2026-12-21T20:30:20+00:00",
+      "updated_at": "2026-12-28T13:07:07+00:00",
+      "draft": false,
+      "commits": 2,
+      "changed_files": 1,
+      "additions": 3,
+      "deletions": 1,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -69,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "38f7ccb5fd5538ab0e445c7c1b74c37bfd0a324d",
+      "fetched_sha": "38f7ccb5fd5538ab0e445c7c1b74c37bfd0a324d",
+      "result": "pending"
+    },
+    {
+      "number": 130438,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130438",
+      "title": "drivers: flash: renesas_ra: invalidate D-Cache after flash modifications",
+      "status": "ready",
+      "author": "hongquan-prog",
+      "assignees": [
+        "KhiemNguyenT",
+        "khoa-nguyen-18",
+        "soburi"
+      ],
+      "approvers": [
+        "ZhaoxiangJin",
+        "khoa-nguyen-18"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "fix/128930-renesas-ra-flash-cache",
+        "sha": "2d1174711d1d43fdcbd21c69806f45a26df7efca",
+        "repo": "hongquan-prog/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "Release",
+        "area: Boards/SoCs",
+        "area: Flash",
+        "platform: Renesas RA",
+        "size: L"
+      ],
+      "created_at": "2026-12-22T02:19:20+00:00",
+      "updated_at": "2026-12-28T07:02:42+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 9,
+      "additions": 60,
+      "deletions": 30,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -64,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "2d1174711d1d43fdcbd21c69806f45a26df7efca",
+      "fetched_sha": "2d1174711d1d43fdcbd21c69806f45a26df7efca",
+      "result": "pending"
+    },
+    {
+      "number": 130586,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130586",
+      "title": "build(deps): bump es-toolkit from 1.46.1 to 1.54.0 in /doc",
+      "status": "ready",
+      "author": "dependabot[bot]",
+      "assignees": [
+        "kartben"
+      ],
+      "approvers": [
+        "henrikbrixandersen",
+        "kartben"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "dependabot/npm_and_yarn/doc/es-toolkit-1.54.0",
+        "sha": "b184cfef886958c16f977d0ddae86dc7767b7205",
+        "repo": "zephyrproject-rtos/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Documentation Infrastructure",
+        "dependencies",
+        "javascript",
+        "size: M"
+      ],
+      "created_at": "2026-12-22T23:15:20+00:00",
+      "updated_at": "2026-12-28T11:14:44+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 6,
+      "deletions": 4,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -43,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "b184cfef886958c16f977d0ddae86dc7767b7205",
+      "fetched_sha": "b184cfef886958c16f977d0ddae86dc7767b7205",
+      "result": "pending"
+    },
+    {
+      "number": 130712,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130712",
+      "title": "Bluetooth: Host: Use peer address in LE Ext Create Conn v2",
+      "status": "ready",
+      "author": "MayCXC",
+      "assignees": [
+        "jhedberg"
+      ],
+      "approvers": [
+        "jhedberg",
+        "zhongzhijie1"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "bt-host-pawr-create-conn-synced-peer-addr",
+        "sha": "aa27be06f1f83df7a7f587358759d3467002283d",
+        "repo": "MayCXC/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Bluetooth",
+        "area: Bluetooth Host",
+        "size: M"
+      ],
+      "created_at": "2026-12-24T02:11:32+00:00",
+      "updated_at": "2026-12-25T02:50:56+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 3,
+      "additions": 12,
+      "deletions": 1,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -16,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "aa27be06f1f83df7a7f587358759d3467002283d",
+      "fetched_sha": "aa27be06f1f83df7a7f587358759d3467002283d",
+      "result": "pending"
+    },
+    {
+      "number": 130713,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130713",
+      "title": "Bluetooth: Fix response_slot_spacing unit in sync comments",
+      "status": "ready",
+      "author": "MayCXC",
+      "assignees": [
+        "jhedberg"
+      ],
+      "approvers": [
+        "Thalley",
+        "jhedberg"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "bt-doc-pawr-sync-response-slot-spacing-unit",
+        "sha": "23cd4439d3a2cdb3bcdda3ce1baf287cf3291ca4",
+        "repo": "MayCXC/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Bluetooth",
+        "area: Bluetooth Host",
+        "size: S"
+      ],
+      "created_at": "2026-12-24T02:11:34+00:00",
+      "updated_at": "2026-12-28T16:33:35+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 2,
+      "additions": 2,
+      "deletions": 2,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -16,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "23cd4439d3a2cdb3bcdda3ce1baf287cf3291ca4",
+      "fetched_sha": "23cd4439d3a2cdb3bcdda3ce1baf287cf3291ca4",
+      "result": "pending"
+    },
+    {
+      "number": 130762,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130762",
+      "title": "arch: hexagon: lock interrupts in z_hexagon_fatal_error",
+      "status": "ready",
+      "author": "EmbeddedAndroid",
+      "assignees": [
+        "androm3da",
+        "malto101"
+      ],
+      "approvers": [
+        "androm3da",
+        "dkalowsk",
+        "malto101"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "hexagon-fatal-irq-lock",
+        "sha": "0bf2cd36853e60ffa85d35024fbce519a8b8b941",
+        "repo": "EmbeddedAndroid/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "size: S"
+      ],
+      "created_at": "2026-12-24T15:07:18+00:00",
+      "updated_at": "2026-12-24T19:17:20+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 3,
+      "deletions": 0,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -3,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "0bf2cd36853e60ffa85d35024fbce519a8b8b941",
+      "fetched_sha": "0bf2cd36853e60ffa85d35024fbce519a8b8b941",
+      "result": "pending"
+    },
+    {
+      "number": 130771,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130771",
+      "title": "arch: arm64: fix SVE build and test failures with Clang",
+      "status": "ready",
+      "author": "wearyzen",
+      "assignees": [
+        "wearyzen"
+      ],
+      "approvers": [
+        "hongquan-prog",
+        "kartben"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "fix/arm64-llvm-sve",
+        "sha": "6c9ed89f4f1eeebe721121cece4d59f32df789b3",
+        "repo": "wearyzen/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: ARM64",
+        "area: Tests",
+        "size: L"
+      ],
+      "created_at": "2026-12-24T18:23:57+00:00",
+      "updated_at": "2026-12-25T12:57:32+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 3,
+      "additions": 27,
+      "deletions": 28,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": 0,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "6c9ed89f4f1eeebe721121cece4d59f32df789b3",
+      "fetched_sha": "6c9ed89f4f1eeebe721121cece4d59f32df789b3",
+      "result": "pending"
+    },
+    {
+      "number": 130843,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130843",
+      "title": "boards: waveshare: rp2350_zero: add missing OpenOCD config",
+      "status": "ready",
+      "author": "axrbl",
+      "assignees": [
+        "hongquan-prog"
+      ],
+      "approvers": [
+        "ZhaoxiangJin",
+        "hongquan-prog",
+        "soburi",
+        "zevorn"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "fix/rp2350-zero-openocd-cfg",
+        "sha": "cad4f10488bb29bcb53c34ade33214d475ee6b33",
+        "repo": "axrbl/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "Trivial",
+        "area: Boards/SoCs",
+        "platform: Waveshare",
+        "size: M"
+      ],
+      "created_at": "2026-12-25T06:04:37+00:00",
+      "updated_at": "2026-12-28T09:31:59+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 12,
+      "deletions": 0,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -80,
+      "hotfix": false,
+      "trivial": true,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "cad4f10488bb29bcb53c34ade33214d475ee6b33",
+      "fetched_sha": "cad4f10488bb29bcb53c34ade33214d475ee6b33",
+      "result": "pending"
+    },
+    {
+      "number": 130940,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130940",
+      "title": "boards: waveshare: esp32p4_eth: add missing OpenOCD config",
+      "status": "ready",
+      "author": "axrbl",
+      "assignees": [
+        "hongquan-prog"
+      ],
+      "approvers": [
+        "hongquan-prog",
+        "zevorn"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "fix/esp32p4-eth-openocd-cfg",
+        "sha": "afa7a356c208d9721cdac002d1c8ef536a1030c3",
+        "repo": "axrbl/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "Trivial",
+        "area: Boards/SoCs",
+        "platform: Waveshare",
+        "size: S"
+      ],
+      "created_at": "2026-12-26T04:10:15+00:00",
+      "updated_at": "2026-12-28T09:32:52+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 8,
+      "deletions": 0,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -58,
+      "hotfix": false,
+      "trivial": true,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "afa7a356c208d9721cdac002d1c8ef536a1030c3",
+      "fetched_sha": "afa7a356c208d9721cdac002d1c8ef536a1030c3",
+      "result": "pending"
+    },
+    {
+      "number": 131033,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/131033",
+      "title": "doc: doxygen: quote the requirements INPUT directory",
+      "status": "ready",
+      "author": "nashif",
+      "assignees": [
+        "kartben"
+      ],
+      "approvers": [
+        "jhedberg",
+        "kartben"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "topic/doc/doxy-req-input-quote",
+        "sha": "fe63ae24712966e18ca7dbca315d6ccb0410a5ae",
+        "repo": "nashif/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "Trivial",
+        "area: Documentation Infrastructure",
+        "size: XS"
+      ],
+      "created_at": "2026-12-27T19:54:32+00:00",
+      "updated_at": "2026-12-28T11:14:26+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 1,
+      "deletions": 1,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -18,
+      "hotfix": false,
+      "trivial": true,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "fe63ae24712966e18ca7dbca315d6ccb0410a5ae",
+      "fetched_sha": "fe63ae24712966e18ca7dbca315d6ccb0410a5ae",
+      "result": "pending"
+    }
+  ]
+}
