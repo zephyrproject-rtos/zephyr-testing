@@ -21,7 +21,7 @@ jobs:
       group: zephyr-runner-v2-linux-x64-4xlarge
     timeout-minutes: 360
     container:
-      image: ghcr.io/zephyrproject-rtos/ci-repo-cache:v0.29.4.20260912
+      image: ghcr.io/zephyrproject-rtos/ci-repo-cache:v0.30.1.20261231
       options: '--entrypoint /bin/bash'
     strategy:
       fail-fast: false
