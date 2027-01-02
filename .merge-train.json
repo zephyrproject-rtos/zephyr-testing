@@ -1,0 +1,599 @@
+{
+  "schema": 1,
+  "created_at": "2027-01-02T08:24:24+00:00",
+  "target": "main",
+  "remote": "upstream",
+  "status": "ready",
+  "branch": "integration/main-2027-01-02",
+  "base": "d9f93cc8a81d42ca6853cb10a751d9ca0962fa33",
+  "merge_list": {
+    "updated": "2027-01-02T08:23:32.937498+00:00",
+    "freeze_mode": false,
+    "latest_tag": "v4.5.0",
+    "review_window_biz_hours": 48,
+    "review_window_trivial_hours": 4,
+    "count": 257,
+    "source": "https://merge-list.zephyrproject.io/merge_list.json",
+    "fetched_at": "2027-01-02T08:24:19+00:00"
+  },
+  "pull_requests": [
+    {
+      "number": 129631,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129631",
+      "title": "zvfs: fdtable: do not re-initialize a reused descriptor lock",
+      "status": "ready",
+      "author": "djiatsaf-st",
+      "assignees": [
+        "nashif"
+      ],
+      "approvers": [
+        "juickar",
+        "nashif",
+        "zafersn"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "ztb_fix_mdns_net_c5",
+        "sha": "d6817e375198971970233c17b92dab09fa8897c7",
+        "repo": "djiatsaf-st/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Base OS",
+        "size: M"
+      ],
+      "created_at": "2026-12-15T16:09:30+00:00",
+      "updated_at": "2027-01-02T07:29:57+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 11,
+      "deletions": 2,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -132,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "d6817e375198971970233c17b92dab09fa8897c7",
+      "fetched_sha": "d6817e375198971970233c17b92dab09fa8897c7",
+      "result": "pending"
+    },
+    {
+      "number": 129932,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/129932",
+      "title": "doc: migration-guide: add input sync downstream checklist",
+      "status": "ready",
+      "author": "fabiobaltieri",
+      "assignees": [
+        "nashif"
+      ],
+      "approvers": [
+        "kartben",
+        "nashif"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "input-migration-checklist",
+        "sha": "cf1ee28ff33416a5984f79e2be1fc7b832ec7ee3",
+        "repo": "fabiobaltieri/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "Release",
+        "Trivial",
+        "size: M"
+      ],
+      "created_at": "2026-12-17T13:22:35+00:00",
+      "updated_at": "2027-01-02T07:22:16+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 10,
+      "deletions": 0,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -373,
+      "hotfix": false,
+      "trivial": true,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "cf1ee28ff33416a5984f79e2be1fc7b832ec7ee3",
+      "fetched_sha": "cf1ee28ff33416a5984f79e2be1fc7b832ec7ee3",
+      "result": "pending"
+    },
+    {
+      "number": 130113,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130113",
+      "title": "drivers: auxdisplay: validate embedded user pointers in syscalls",
+      "status": "ready",
+      "author": "nashif",
+      "assignees": [
+        "thedjnK"
+      ],
+      "approvers": [
+        "kartben",
+        "thedjnK"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "topic/security/auxdisplay-syscall-pointers",
+        "sha": "f0cad5f7bce751014bafe778890a7aedb93d9c74",
+        "repo": "nashif/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "ai-review",
+        "area: Aux display",
+        "size: M"
+      ],
+      "created_at": "2026-12-18T16:42:22+00:00",
+      "updated_at": "2027-01-02T07:20:46+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 37,
+      "deletions": 4,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -199,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "f0cad5f7bce751014bafe778890a7aedb93d9c74",
+      "fetched_sha": "f0cad5f7bce751014bafe778890a7aedb93d9c74",
+      "result": "pending"
+    },
+    {
+      "number": 130227,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130227",
+      "title": "kernel: stop relying on assertions and CHECKIF() for runtime conditions",
+      "status": "ready",
+      "author": "nashif",
+      "assignees": [
+        "npitre",
+        "peter-mitsis"
+      ],
+      "approvers": [
+        "kartben",
+        "npitre"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "topic/kernel/assert_audit",
+        "sha": "efa8a811a26e7ca967db1ae3079653d238d69b4c",
+        "repo": "nashif/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "ai-review",
+        "area: Kernel",
+        "area: Tests",
+        "area: Userspace",
+        "size: L"
+      ],
+      "created_at": "2026-12-20T11:46:28+00:00",
+      "updated_at": "2027-01-02T07:20:01+00:00",
+      "draft": false,
+      "commits": 7,
+      "changed_files": 8,
+      "additions": 46,
+      "deletions": 36,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -192,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "efa8a811a26e7ca967db1ae3079653d238d69b4c",
+      "fetched_sha": "efa8a811a26e7ca967db1ae3079653d238d69b4c",
+      "result": "pending"
+    },
+    {
+      "number": 130495,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130495",
+      "title": "twister: read the build log footprint of the default sysbuild domain",
+      "status": "ready",
+      "author": "bernhardrtr",
+      "assignees": [
+        "nashif"
+      ],
+      "approvers": [
+        "hakehuang",
+        "kartben",
+        "nashif"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "fix/twister-footprint-sysbuild",
+        "sha": "c51c7ef2e33e45575de73fa9ed3717d16578a10d",
+        "repo": "swarovskioptik-zephyrproject-rtos/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Twister",
+        "size: L"
+      ],
+      "created_at": "2026-12-22T12:29:06+00:00",
+      "updated_at": "2027-01-02T07:29:43+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 5,
+      "additions": 126,
+      "deletions": 16,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -155,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "c51c7ef2e33e45575de73fa9ed3717d16578a10d",
+      "fetched_sha": "c51c7ef2e33e45575de73fa9ed3717d16578a10d",
+      "result": "pending"
+    },
+    {
+      "number": 130721,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130721",
+      "title": "tests: modules: tf-m: regression: fix crypto test failures in small profile",
+      "status": "ready",
+      "author": "ccli8",
+      "assignees": [
+        "nashif"
+      ],
+      "approvers": [
+        "kartben",
+        "nashif",
+        "valeriosetti"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "nvt_tfm_regression_fix_crypto_failure_in_small",
+        "sha": "3864bf4957c98ac442848295208f5e933088a6b1",
+        "repo": "ccli8/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: TF-M",
+        "area: Tests",
+        "size: S"
+      ],
+      "created_at": "2026-12-24T05:52:23+00:00",
+      "updated_at": "2027-01-02T07:28:47+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 6,
+      "deletions": 1,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -114,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "3864bf4957c98ac442848295208f5e933088a6b1",
+      "fetched_sha": "3864bf4957c98ac442848295208f5e933088a6b1",
+      "result": "pending"
+    },
+    {
+      "number": 130875,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130875",
+      "title": "ci: track the kernel benchmarks on main over time",
+      "status": "ready",
+      "author": "nashif",
+      "assignees": [
+        "nashif",
+        "stephanosio"
+      ],
+      "approvers": [
+        "kartben",
+        "stephanosio"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "topic/ci/kernel_latency_tracking",
+        "sha": "2eb924b5da6bcf746814b43b072b88c0c920aca6",
+        "repo": "nashif/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Benchmarks",
+        "area: Continuous Integration",
+        "area: Tests",
+        "size: XL"
+      ],
+      "created_at": "2026-12-25T10:57:16+00:00",
+      "updated_at": "2027-01-02T08:09:16+00:00",
+      "draft": false,
+      "commits": 7,
+      "changed_files": 7,
+      "additions": 1179,
+      "deletions": 1,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -83,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "2eb924b5da6bcf746814b43b072b88c0c920aca6",
+      "fetched_sha": "2eb924b5da6bcf746814b43b072b88c0c920aca6",
+      "result": "pending"
+    },
+    {
+      "number": 130909,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/130909",
+      "title": "boards: native: nrf_bsim: Fix a radio model hang with clock drift",
+      "status": "ready",
+      "author": "jhedberg",
+      "assignees": [
+        "aescolar"
+      ],
+      "approvers": [
+        "aescolar",
+        "kartben"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "bsim-nbr-drift",
+        "sha": "f0e2d597b3b3c68d2d09b0a1c04758f8fb28e2da",
+        "repo": "jhedberg/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "ai-review",
+        "area: Boards/SoCs",
+        "platform: nRF BSIM",
+        "size: M"
+      ],
+      "created_at": "2026-12-25T15:57:46+00:00",
+      "updated_at": "2027-01-02T07:19:04+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 11,
+      "deletions": 13,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -79,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "f0e2d597b3b3c68d2d09b0a1c04758f8fb28e2da",
+      "fetched_sha": "f0e2d597b3b3c68d2d09b0a1c04758f8fb28e2da",
+      "result": "pending"
+    },
+    {
+      "number": 131024,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/131024",
+      "title": "cmake: sca: eclair: Use C standard type model for Rule 12.2.",
+      "status": "ready",
+      "author": "nvetrini",
+      "assignees": [
+        "nashif"
+      ],
+      "approvers": [
+        "kartben",
+        "nashif"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "R12_2_esstype",
+        "sha": "3440df84d75cdffcc53980f4c236e5bdf421584e",
+        "repo": "BUGSENG/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "area: Build System",
+        "area: Linters",
+        "size: M"
+      ],
+      "created_at": "2026-12-27T14:16:35+00:00",
+      "updated_at": "2027-01-02T07:18:44+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 3,
+      "deletions": 7,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -72,
+      "hotfix": false,
+      "trivial": false,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "3440df84d75cdffcc53980f4c236e5bdf421584e",
+      "fetched_sha": "3440df84d75cdffcc53980f4c236e5bdf421584e",
+      "result": "pending"
+    },
+    {
+      "number": 131465,
+      "url": "https://github.com/zephyrproject-rtos/zephyr/pull/131465",
+      "title": "tracing: fix -Wpointer-sign warnings in tracing_core.c",
+      "status": "ready",
+      "author": "libmid",
+      "assignees": [
+        "nashif"
+      ],
+      "approvers": [
+        "kartben",
+        "nashif"
+      ],
+      "base": "main",
+      "head": {
+        "ref": "fix-8921-tracing",
+        "sha": "b1db80febf5be5a0cbf33903ef888daa333c8979",
+        "repo": "libmid/zephyr"
+      },
+      "milestone": null,
+      "labels": [
+        "Trivial",
+        "ai-review",
+        "area: Tracing",
+        "size: S"
+      ],
+      "created_at": "2027-01-01T05:23:17+00:00",
+      "updated_at": "2027-01-02T07:18:58+00:00",
+      "draft": false,
+      "commits": 1,
+      "changed_files": 1,
+      "additions": 2,
+      "deletions": 2,
+      "gates": {
+        "conflict": "pass",
+        "ci": "pass",
+        "approval": "pass",
+        "review_time": "pass"
+      },
+      "rebaseable": true,
+      "mergeable_state": "blocked",
+      "approved": true,
+      "ci_state": "SUCCESS",
+      "assignee_approved": true,
+      "review_window_elapsed": true,
+      "time_left_hours": -23,
+      "hotfix": false,
+      "trivial": true,
+      "override_required": false,
+      "dnm": false,
+      "dismissed": false,
+      "ci_run_recent": true,
+      "ci_age_days": null,
+      "frozen": false,
+      "head_sha": "b1db80febf5be5a0cbf33903ef888daa333c8979",
+      "fetched_sha": "b1db80febf5be5a0cbf33903ef888daa333c8979",
+      "result": "pending"
+    }
+  ]
+}
